@@ -6,7 +6,29 @@ const products = [
   {id:5, name:"Classic Sunglasses", price:799, category:"Fashion", icon:"🕶️"},
   {id:6, name:"Travel Bottle", price:499, category:"Accessories", icon:"🧴"},
   {id:7, name:"Bluetooth Speaker", price:1299, category:"Electronics", icon:"🔊"},
-  {id:8, name:"Fashion Watch", price:1599, category:"Accessories", icon:"⌚"}
+  {id:8, name:"Fashion Watch", price:1599, category:"Accessories", icon:"⌚"},
+
+  {id:9, name:"Vitamin C Serum", price:499, category:"Beauty", icon:"🧴"},
+  {id:10, name:"Face Wash", price:249, category:"Beauty", icon:"🫧"},
+  {id:11, name:"Moisturizer", price:299, category:"Beauty", icon:"🧴"},
+  {id:12, name:"Sunscreen", price:349, category:"Beauty", icon:"☀️"},
+  {id:13, name:"Lip Balm", price:149, category:"Beauty", icon:"💄"},
+  {id:14, name:"Body Lotion", price:399, category:"Beauty", icon:"🧴"},
+  {id:15, name:"Gaming Mouse", price:699, category:"Electronics", icon:"🖱️"},
+  {id:16, name:"Mechanical Keyboard", price:1499, category:"Electronics", icon:"⌨️"},
+  {id:17, name:"Power Bank", price:999, category:"Electronics", icon:"🔋"},
+  {id:18, name:"Wireless Earbuds", price:1199, category:"Electronics", icon:"🎧"},
+  {id:19, name:"Laptop Stand", price:599, category:"Accessories", icon:"💻"},
+  {id:20, name:"Women's Handbag", price:1299, category:"Fashion", icon:"👜"},
+  {id:21, name:"Denim Jacket", price:1799, category:"Fashion", icon:"🧥"},
+  {id:22, name:"Sports Shoes", price:1999, category:"Fashion", icon:"👟"},
+  {id:23, name:"Travel Backpack", price:1199, category:"Accessories", icon:"🎒"},
+  {id:24, name:"Hair Shampoo", price:299, category:"Beauty", icon:"🧴"},
+  {id:25, name:"Face Moisturizer", price:349, category:"Beauty", icon:"🧴"},
+  {id:26, name:"Rose Lip Balm", price:199, category:"Beauty", icon:"💄"},
+  {id:27, name:"Sunglasses Case", price:249, category:"Accessories", icon:"🕶️"},
+  {id:28, name:"Ceramic Coffee Mug", price:299, category:"Home", icon:"☕"},
+  {id:29, name:"Table Lamp", price:899, category:"Home", icon:"💡"}
 ];
 
 let cart = JSON.parse(localStorage.getItem("auraCart") || "[]");
