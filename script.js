@@ -28,8 +28,48 @@ const products = [
   {id:26, name:"Rose Lip Balm", price:199, category:"Beauty", icon:"💄"},
   {id:27, name:"Sunglasses Case", price:249, category:"Accessories", icon:"🕶️"},
   {id:28, name:"Ceramic Coffee Mug", price:299, category:"Home", icon:"☕"},
-  {id:29, name:"Table Lamp", price:899, category:"Home", icon:"💡"}
+  {id:29, name:"Table Lamp", price:899, category:"Home", icon:"💡"},
+  // FASHION
+  {id:30, name:"Women Floral Kurti", price:599, category:"Fashion", image:"https://images.unsplash.com/photo-1583391733956-6c78276477e8"},
+  {id:31, name:"Casual Women Top", price:399, category:"Fashion", image:"https://images.unsplash.com/photo-1483985988355-763728e1935b"},
+  {id:32, name:"Men Casual Shirt", price:699, category:"Fashion", image:"https://images.unsplash.com/photo-1596755094514-f87e34085b2c"},
+  {id:33, name:"Women Printed Dress", price:799, category:"Fashion", image:"https://images.unsplash.com/photo-1539109136881-3be0616acf4b"},
+  {id:34, name:"Stylish Jeans", price:899, category:"Fashion", image:"https://images.unsplash.com/photo-1541099649105-f69ad21f3246"},
+  {id:35, name:"Cotton Saree", price:999, category:"Fashion", image:"https://images.unsplash.com/photo-1610030469983-98e550d6193c"},
+  {id:36, name:"Men T-Shirt", price:449, category:"Fashion", image:"https://images.unsplash.com/photo-1521572163474-6864f9cf17ab"},
+  {id:37, name:"Women Hoodie", price:749, category:"Fashion", image:"https://images.unsplash.com/photo-1556821840-3a63f95609a7"},
+  {id:38, name:"Casual Jacket", price:1199, category:"Fashion", image:"https://images.unsplash.com/photo-1544022613-e87ca75a784a"},
+  {id:39, name:"Party Wear Dress", price:1299, category:"Fashion", image:"https://images.unsplash.com/photo-1566174053879-31528523f8ae"},
+
+  // BEAUTY
+  {id:40, name:"Vitamin C Serum", price:299, category:"Beauty", image:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b"},
+  {id:41, name:"Face Moisturizer", price:249, category:"Beauty", image:"https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19"},
+  {id:42, name:"Sunscreen SPF 50", price:349, category:"Beauty", image:"https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8"},
+  {id:43, name:"Lipstick", price:199, category:"Beauty", image:"https://images.unsplash.com/photo-1586495777744-4413f21062fa"},
+  {id:44, name:"Makeup Kit", price:699, category:"Beauty", image:"https://images.unsplash.com/photo-1512496015851-a90fb38ba796"},
+
+  // HOME
+  {id:45, name:"Decorative Table Lamp", price:599, category:"Home", image:"https://images.unsplash.com/photo-1507473885765-e6ed057f782c"},
+  {id:46, name:"Wall Clock", price:399, category:"Home", image:"https://images.unsplash.com/photo-1563861826100-9cb868fdbe1c"},
+  {id:47, name:"Decorative Vase", price:349, category:"Home", image:"https://images.unsplash.com/photo-1578500494198-246f612d3b3d"},
+  {id:48, name:"Cushion Set", price:499, category:"Home", image:"https://images.unsplash.com/photo-1584100936595-c0654b55a2e2"},
+  {id:49, name:"Indoor Plant Pot", price:299, category:"Home", image:"https://images.unsplash.com/photo-1485955900006-10f4d324d411"},
+
+  // ACCESSORIES
+  {id:50, name:"Women Handbag", price:799, category:"Accessories", image:"https://images.unsplash.com/photo-1584917865442-de89df76afd3"},
+  {id:51, name:"Stylish Backpack", price:699, category:"Accessories", image:"https://images.unsplash.com/photo-1553062407-98eeb64c6a62"},
+  {id:52, name:"Classic Sunglasses", price:399, category:"Accessories", image:"https://images.unsplash.com/photo-1511499767150-a48a237f0083"},
+  {id:53, name:"Wrist Watch", price:999, category:"Accessories", image:"https://images.unsplash.com/photo-1523275335684-37898b6baf30"},
+  {id:54, name:"Fashion Earrings", price:249, category:"Accessories", image:"https://images.unsplash.com/photo-1535632066927-ab7c9ab60908"},
+
+  // ELECTRONICS
+  {id:55, name:"Wireless Headphones", price:1499, category:"Electronics", image:"https://images.unsplash.com/photo-1505740420928-5e560c06d30e"},
+  {id:56, name:"Smart Watch", price:1299, category:"Electronics", image:"https://images.unsplash.com/photo-1523275335684-37898b6baf30"},
+  {id:57, name:"Bluetooth Speaker", price:999, category:"Electronics", image:"https://images.unsplash.com/photo-1608043152269-423dbba4e7e1"},
+  {id:58, name:"Wireless Mouse", price:499, category:"Electronics", image:"https://images.unsplash.com/photo-1527814050087-3793815479db"},
+  {id:59, name:"Mobile Power Bank", price:899, category:"Electronics", image:"https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5"}
 ];
+
 
 let cart = JSON.parse(localStorage.getItem("auraCart") || "[]");
 let wishlist = JSON.parse(localStorage.getItem("auraWishlist") || "[]");
