@@ -1,20 +1,27 @@
+"use strict";
+
 // =====================================
-// AURAMART - COMPLETE JAVASCRIPT
+// 1. ALL PRODUCTS - 58 PRODUCTS
 // =====================================
 
-// ALL PRODUCTS
 const products = [
-  // OLD PRODUCTS
+
+  // ELECTRONICS
   {id:1,name:"Wireless Headphones",price:1499,category:"Electronics",icon:"🎧"},
   {id:2,name:"Smart Watch",price:2199,category:"Electronics",icon:"⌚"},
-  {id:3,name:"Stylish Backpack",price:999,category:"Accessories",icon:"🎒"},
+  {id:7,name:"Bluetooth Speaker",price:1299,category:"Electronics",icon:"🔊"},
+  {id:50,name:"Mini Bluetooth Earbuds",price:599,category:"Electronics",icon:"🎧"},
+  {id:51,name:"LED Night Lamp",price:299,category:"Electronics",icon:"💡"},
+  {id:52,name:"Mobile Phone Stand",price:149,category:"Electronics",icon:"📱"},
+  {id:53,name:"USB Charging Cable",price:99,category:"Electronics",icon:"🔌"},
+  {id:54,name:"Portable Mini Fan",price:399,category:"Electronics",icon:"🌀"},
+  {id:55,name:"Wireless Mouse",price:349,category:"Electronics",icon:"🖱️"},
+  {id:56,name:"Digital Alarm Clock",price:299,category:"Electronics",icon:"⏰"},
+  {id:57,name:"LED Desk Light",price:349,category:"Electronics",icon:"💡"},
+
+  // FASHION
   {id:4,name:"Casual Sneakers",price:1799,category:"Fashion",icon:"👟"},
   {id:5,name:"Classic Sunglasses",price:799,category:"Fashion",icon:"🕶️"},
-  {id:6,name:"Travel Bottle",price:499,category:"Accessories",icon:"🧴"},
-  {id:7,name:"Bluetooth Speaker",price:1299,category:"Electronics",icon:"🔊"},
-  {id:8,name:"Fashion Watch",price:1599,category:"Accessories",icon:"⌚"},
-
-  // FASHION PRODUCTS
   {id:30,name:"Women's Printed Kurti",price:399,category:"Fashion",icon:"👗"},
   {id:31,name:"Floral Cotton Kurti",price:449,category:"Fashion",icon:"🌸"},
   {id:32,name:"Women's Casual Top",price:299,category:"Fashion",icon:"👚"},
@@ -27,33 +34,55 @@ const products = [
   {id:39,name:"Women's Night Suit",price:499,category:"Fashion",icon:"🌙"},
 
   // ACCESSORIES
+  {id:3,name:"Stylish Backpack",price:999,category:"Accessories",icon:"🎒"},
+  {id:6,name:"Travel Bottle",price:499,category:"Accessories",icon:"🧴"},
+  {id:8,name:"Fashion Watch",price:1599,category:"Accessories",icon:"⌚"},
   {id:40,name:"Fashion Earrings Set",price:149,category:"Accessories",icon:"💎"},
   {id:41,name:"Women's Handbag",price:499,category:"Accessories",icon:"👜"},
   {id:42,name:"Trendy Hair Clips",price:99,category:"Accessories",icon:"🎀"},
   {id:43,name:"Fashion Bracelet",price:129,category:"Accessories",icon:"📿"},
   {id:44,name:"Women's Wallet",price:199,category:"Accessories",icon:"👛"},
-  {id:45,name:"Makeup Brush Set",price:249,category:"Accessories",icon:"💄"},
+  {id:45,name:"Makeup Brush Set",price:249,category:"Accessories",icon:"🖌️"},
   {id:46,name:"Decorative Necklace",price:199,category:"Accessories",icon:"📿"},
   {id:47,name:"Ladies Sling Bag",price:399,category:"Accessories",icon:"👜"},
   {id:48,name:"Stylish Hair Band",price:99,category:"Accessories",icon:"🎀"},
   {id:49,name:"Makeup Organizer",price:299,category:"Accessories",icon:"🧴"},
-
-  // ELECTRONICS
-  {id:50,name:"Mini Bluetooth Earbuds",price:599,category:"Electronics",icon:"🎧"},
-  {id:51,name:"LED Night Lamp",price:299,category:"Electronics",icon:"💡"},
-  {id:52,name:"Mobile Phone Stand",price:149,category:"Electronics",icon:"📱"},
-  {id:53,name:"USB Charging Cable",price:99,category:"Electronics",icon:"🔌"},
-  {id:54,name:"Portable Mini Fan",price:399,category:"Electronics",icon:"🌀"},
-  {id:55,name:"Wireless Mouse",price:349,category:"Electronics",icon:"🖱️"},
-  {id:56,name:"Digital Alarm Clock",price:299,category:"Electronics",icon:"⏰"},
-  {id:57,name:"LED Desk Light",price:349,category:"Electronics",icon:"💡"},
   {id:58,name:"Mobile Back Cover",price:149,category:"Accessories",icon:"📱"},
-  {id:59,name:"Travel Jewellery Box",price:249,category:"Accessories",icon:"💍"}
+  {id:59,name:"Travel Jewellery Box",price:249,category:"Accessories",icon:"💍"},
+
+  // PERSONAL CARE
+  {id:60,name:"Face Wash",price:199,category:"Personal Care",icon:"🧴"},
+  {id:61,name:"Body Lotion",price:249,category:"Personal Care",icon:"🧴"},
+  {id:62,name:"Hair Shampoo",price:179,category:"Personal Care",icon:"🫧"},
+  {id:63,name:"Hair Conditioner",price:199,category:"Personal Care",icon:"🧖"},
+  {id:64,name:"Hand Wash",price:99,category:"Personal Care",icon:"🧼"},
+
+  // HOME & LIVING
+  {id:65,name:"Decorative Table Lamp",price:599,category:"Home & Living",icon:"💡"},
+  {id:66,name:"Soft Cushion Set",price:399,category:"Home & Living",icon:"🛋️"},
+  {id:67,name:"Wall Clock",price:499,category:"Home & Living",icon:"🕰️"},
+  {id:68,name:"Storage Organizer",price:299,category:"Home & Living",icon:"🧺"},
+  {id:69,name:"Decorative Flower Vase",price:349,category:"Home & Living",icon:"🏺"},
+
+  // BEAUTY
+  {id:70,name:"Lipstick",price:249,category:"Beauty",icon:"💄"},
+  {id:71,name:"Nail Paint Set",price:199,category:"Beauty",icon:"💅"},
+  {id:72,name:"Face Serum",price:399,category:"Beauty",icon:"✨"},
+  {id:73,name:"Makeup Kit",price:599,category:"Beauty",icon:"💋"},
+  {id:74,name:"Compact Powder",price:249,category:"Beauty",icon:"🪞"},
+
+  // SPORTS & FITNESS
+  {id:75,name:"Yoga Mat",price:499,category:"Sports & Fitness",icon:"🧘"},
+  {id:76,name:"Skipping Rope",price:149,category:"Sports & Fitness",icon:"🏃"},
+  {id:77,name:"Gym Water Bottle",price:299,category:"Sports & Fitness",icon:"🥤"},
+  {id:78,name:"Sports Bag",price:699,category:"Sports & Fitness",icon:"🎒"},
+  {id:79,name:"Fitness Resistance Bands",price:249,category:"Sports & Fitness",icon:"💪"}
+
 ];
 
 
 // =====================================
-// PRODUCT IMAGE KEYWORDS
+// 2. PRODUCT IMAGE KEYWORDS
 // =====================================
 
 const imageTags = {
@@ -97,11 +126,38 @@ const imageTags = {
   56:"digital alarm clock",
   57:"LED desk lamp",
   58:"mobile phone case",
-  59:"jewellery box"
+  59:"jewellery box",
+
+  60:"face wash bottle",
+  61:"body lotion bottle",
+  62:"shampoo bottle",
+  63:"hair conditioner bottle",
+  64:"hand wash bottle",
+
+  65:"decorative table lamp",
+  66:"decorative cushions",
+  67:"modern wall clock",
+  68:"storage organizer",
+  69:"flower vase",
+
+  70:"lipstick makeup",
+  71:"nail polish set",
+  72:"face serum bottle",
+  73:"makeup kit",
+  74:"compact powder",
+
+  75:"yoga mat",
+  76:"skipping rope",
+  77:"gym water bottle",
+  78:"sports bag",
+  79:"fitness resistance bands"
 };
 
 
-// PRODUCT IMAGE FUNCTION
+// =====================================
+// 3. PRODUCT IMAGE FUNCTION
+// =====================================
+
 function productImage(p) {
   const tag = imageTags[p.id] || p.name;
 
@@ -120,7 +176,7 @@ function productImage(p) {
 
 
 // =====================================
-// LOCAL STORAGE
+// 4. LOCAL STORAGE
 // =====================================
 
 function loadData(key, fallback) {
@@ -138,27 +194,37 @@ let wishlist = loadData("auraWishlist", []);
 cart = cart
   .filter(item =>
     products.some(p => p.id === Number(item.id)) &&
+    Number.isFinite(Number(item.qty)) &&
     Number(item.qty) > 0
   )
   .map(item => ({
     id: Number(item.id),
-    qty: Number(item.qty)
+    qty: Math.floor(Number(item.qty))
   }));
 
-wishlist = wishlist
-  .filter(id => products.some(p => p.id === Number(id)))
-  .map(Number);
+wishlist = [...new Set(
+  wishlist
+    .map(Number)
+    .filter(id => products.some(p => p.id === id))
+)];
 
-const money = n => "₹" + Number(n).toLocaleString("en-IN");
+let activeCategory = "All";
+
+const money = n =>
+  "₹" + Number(n).toLocaleString("en-IN");
 
 function saveData() {
-  localStorage.setItem("auraCart", JSON.stringify(cart));
-  localStorage.setItem("auraWishlist", JSON.stringify(wishlist));
+  try {
+    localStorage.setItem("auraCart", JSON.stringify(cart));
+    localStorage.setItem("auraWishlist", JSON.stringify(wishlist));
+  } catch (error) {
+    console.error("Could not save shopping data:", error);
+  }
 }
 
 
 // =====================================
-// PRODUCT CARD
+// 5. PRODUCT CARD
 // =====================================
 
 function productCard(p) {
@@ -197,11 +263,10 @@ function productCard(p) {
 
 
 // =====================================
-// PRODUCT DETAILS MODAL
+// 6. PRODUCT DETAILS MODAL
 // =====================================
 
 const modal = document.createElement("div");
-
 modal.id = "product-modal";
 
 modal.style.cssText = `
@@ -246,35 +311,28 @@ modal.innerHTML = `
 
 document.body.appendChild(modal);
 
-
 function showProductDetails(id) {
   const p = products.find(item => item.id === Number(id));
   const content = document.getElementById("modal-content");
 
-  if (!p) {
-    content.innerHTML = `
-      <h2>Product Not Found</h2>
-      <p>This product is not available.</p>
-    `;
-  } else {
-    content.innerHTML = `
-      <div class="product-image">
-        ${productImage(p)}
-      </div>
+  if (!p) return;
 
-      <h2>${p.name}</h2>
+  content.innerHTML = `
+    <div class="product-image">
+      ${productImage(p)}
+    </div>
 
-      <p>Category: ${p.category}</p>
+    <h2>${p.name}</h2>
+    <p>Category: ${p.category}</p>
 
-      <h3 style="color:#8b5cf6">
-        ${money(p.price)}
-      </h3>
+    <h3 style="color:#8b5cf6">
+      ${money(p.price)}
+    </h3>
 
-      <button data-add="${p.id}">
-        Add to Cart
-      </button>
-    `;
-  }
+    <button data-add="${p.id}">
+      Add to Cart
+    </button>
+  `;
 
   modal.style.display = "flex";
 }
@@ -291,25 +349,33 @@ modal.addEventListener("click", event => {
 
 
 // =====================================
-// RENDER PRODUCTS
+// 7. RENDER PRODUCTS
 // =====================================
 
 function renderProducts() {
-  const search = document.getElementById("search").value.toLowerCase();
-  const category = document.getElementById("category").value;
+  const search = document.getElementById("search").value
+    .toLowerCase()
+    .trim();
+
   const sort = document.getElementById("sort").value;
 
-  let list = products.filter(p =>
-    p.name.toLowerCase().includes(search) &&
-    (category === "All" || p.category === category)
-  );
+  let list = products.filter(p => {
+    const matchesSearch =
+      p.name.toLowerCase().includes(search);
+
+    const matchesCategory =
+      activeCategory === "All" ||
+      p.category === activeCategory;
+
+    return matchesSearch && matchesCategory;
+  });
 
   if (sort === "low") {
-    list.sort((a,b) => a.price - b.price);
+    list.sort((a, b) => a.price - b.price);
   }
 
   if (sort === "high") {
-    list.sort((a,b) => b.price - a.price);
+    list.sort((a, b) => b.price - a.price);
   }
 
   document.getElementById("product-list").innerHTML =
@@ -320,7 +386,31 @@ function renderProducts() {
 
 
 // =====================================
-// WISHLIST
+// 8. CATEGORY FILTER
+// =====================================
+
+document.querySelectorAll(".category-card").forEach(btn => {
+  btn.addEventListener("click", () => {
+
+    document.querySelector(".category-card.active")
+      ?.classList.remove("active");
+
+    btn.classList.add("active");
+
+    activeCategory = btn.dataset.category;
+
+    renderProducts();
+
+    document.getElementById("products").scrollIntoView({
+      behavior: "smooth"
+    });
+
+  });
+});
+
+
+// =====================================
+// 9. WISHLIST
 // =====================================
 
 function renderWishlist() {
@@ -337,20 +427,19 @@ function renderWishlist() {
 
 
 // =====================================
-// CART
+// 10. CART
 // =====================================
 
 function renderCart() {
   const container = document.getElementById("cart-items");
 
   document.getElementById("cart-count").textContent =
-    cart.reduce((sum,item) => sum + item.qty, 0);
+    cart.reduce((sum, item) => sum + item.qty, 0);
 
   if (!cart.length) {
     container.innerHTML =
       `<p class="empty">Your cart is empty. Start shopping!</p>`;
   } else {
-
     container.innerHTML = cart.map(item => {
       const p = products.find(x => x.id === item.id);
 
@@ -369,13 +458,9 @@ function renderCart() {
           </div>
 
           <div class="quantity">
-
             <button data-minus="${p.id}">−</button>
-
             <span>${item.qty}</span>
-
             <button data-plus="${p.id}">+</button>
-
           </div>
 
           <strong>
@@ -391,7 +476,7 @@ function renderCart() {
     }).join("");
   }
 
-  const subtotal = cart.reduce((sum,item) => {
+  const subtotal = cart.reduce((sum, item) => {
     const p = products.find(x => x.id === item.id);
     return sum + (p ? p.price * item.qty : 0);
   }, 0);
@@ -414,7 +499,7 @@ function renderCart() {
 
 
 // =====================================
-// REFRESH ALL
+// 11. REFRESH ALL
 // =====================================
 
 function refresh() {
@@ -426,7 +511,7 @@ function refresh() {
 
 
 // =====================================
-// ALL BUTTON ACTIONS
+// 12. ALL BUTTON ACTIONS
 // =====================================
 
 document.addEventListener("click", event => {
@@ -460,6 +545,8 @@ document.addEventListener("click", event => {
       cart.push({id, qty:1});
     }
 
+    modal.style.display = "none";
+
     refresh();
     alert("Product added to your cart!");
   }
@@ -483,9 +570,7 @@ document.addEventListener("click", event => {
       x => x.id === Number(plus.dataset.plus)
     );
 
-    if (item) {
-      item.qty++;
-    }
+    if (item) item.qty++;
 
     refresh();
   }
@@ -495,9 +580,7 @@ document.addEventListener("click", event => {
     const id = Number(minus.dataset.minus);
     const item = cart.find(x => x.id === id);
 
-    if (item) {
-      item.qty--;
-    }
+    if (item) item.qty--;
 
     cart = cart.filter(x => x.qty > 0);
 
@@ -517,16 +600,11 @@ document.addEventListener("click", event => {
 
 
 // =====================================
-// SEARCH, CATEGORY AND SORT
+// 13. SEARCH AND SORT
 // =====================================
 
 document.getElementById("search").addEventListener(
   "input",
-  renderProducts
-);
-
-document.getElementById("category").addEventListener(
-  "change",
   renderProducts
 );
 
@@ -537,7 +615,7 @@ document.getElementById("sort").addEventListener(
 
 
 // =====================================
-// CHECKOUT
+// 14. CHECKOUT
 // =====================================
 
 document.getElementById("checkout-btn").addEventListener("click", () => {
@@ -545,11 +623,10 @@ document.getElementById("checkout-btn").addEventListener("click", () => {
   if (!cart.length) return;
 
   document.getElementById("checkout").scrollIntoView({
-    behavior:"smooth"
+    behavior: "smooth"
   });
 
 });
-
 
 document.getElementById("checkout-form").addEventListener("submit", event => {
 
@@ -581,8 +658,21 @@ document.getElementById("checkout-form").addEventListener("submit", event => {
 });
 
 
+// RESET CHECKOUT FOR NEXT DEMO ORDER
+document.querySelector("#order-success a").addEventListener("click", () => {
+
+  const form = document.getElementById("checkout-form");
+
+  form.reset();
+  form.hidden = false;
+
+  document.getElementById("order-success").hidden = true;
+
+});
+
+
 // =====================================
-// CONTACT FORM
+// 15. CONTACT FORM
 // =====================================
 
 document.getElementById("contact-form").addEventListener("submit", event => {
@@ -590,7 +680,7 @@ document.getElementById("contact-form").addEventListener("submit", event => {
   event.preventDefault();
 
   document.getElementById("contact-status").textContent =
-    "Thank you! This demo form has been submitted locally.";
+    "Thank you! Your demo message has been submitted locally.";
 
   event.target.reset();
 
@@ -598,7 +688,7 @@ document.getElementById("contact-form").addEventListener("submit", event => {
 
 
 // =====================================
-// INITIAL LOAD
+// 16. INITIAL LOAD
 // =====================================
 
 refresh();

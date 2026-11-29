@@ -334,3 +334,111 @@ footer {
   .filters { flex-direction: column; }
   .cart-item { flex-wrap: wrap; }
 }
+/* ===== AURAMART COLORFUL CATEGORIES ===== */
+
+.category-section {
+  padding: 35px 0;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-top: 35px;
+}
+
+.category-card {
+  min-height: 205px;
+  padding: 25px 12px;
+  border: 3px solid transparent;
+  border-radius: 22px;
+  cursor: pointer;
+  text-align: center;
+  color: white;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 20px rgba(70,40,120,0.13);
+}
+
+.category-card:nth-child(1) {
+  background: linear-gradient(135deg,#7041DB,#B65CFA);
+}
+
+.category-card:nth-child(2) {
+  background: linear-gradient(135deg,#087CF0,#40C9F5);
+}
+
+.category-card:nth-child(3) {
+  background: linear-gradient(135deg,#F04491,#FF91B5);
+}
+
+.category-card:nth-child(4) {
+  background: linear-gradient(135deg,#ED861C,#FFC45B);
+}
+
+.category-card:nth-child(5) {
+  background: linear-gradient(135deg,#00A88F,#54DDB5);
+}
+
+.category-card:nth-child(6) {
+  background: linear-gradient(135deg,#6554D9,#A99AFF);
+}
+
+.category-card:nth-child(7) {
+  background: linear-gradient(135deg,#E83E91,#FF83C2);
+}
+
+.category-card:nth-child(8) {
+  background: linear-gradient(135deg,#E34D45,#FF987A);
+}
+
+.category-card span {
+  display: block;
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.category-card h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.category-card p {
+  font-size: 13px;
+  color: white;
+}
+
+.category-card:hover {
+  transform: translateY(-9px) scale(1.02);
+  box-shadow: 0 15px 30px rgba(70,40,120,0.25);
+}
+
+.category-card.active {
+  border-color: white;
+  box-shadow: 0 0 0 3px #8054cf;
+}
+
+@media (max-width: 900px) {
+  .category-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 13px;
+  }
+
+  .category-card {
+    min-height: 165px;
+    padding: 20px 8px;
+  }
+
+  .category-card span {
+    font-size: 38px;
+  }
+
+  .category-card h3 {
+    font-size: 15px;
+  }
+}
