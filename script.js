@@ -76,8 +76,19 @@ const products = [
   {id:76,name:"Skipping Rope",price:149,category:"Sports & Fitness",icon:"🏃"},
   {id:77,name:"Gym Water Bottle",price:299,category:"Sports & Fitness",icon:"🥤"},
   {id:78,name:"Sports Bag",price:699,category:"Sports & Fitness",icon:"🎒"},
-  {id:79,name:"Fitness Resistance Bands",price:249,category:"Sports & Fitness",icon:"💪"}
+  {id:79,name:"Fitness Resistance Bands",price:249,category:"Sports & Fitness",icon:"💪"},
+  // NEW PRODUCTS (80-89)
 
+{id:80, name:"Bluetooth Speaker", price:1299, category:"Electronics", icon:"🔊"},
+{id:81, name:"Gaming Keyboard", price:1799, category:"Electronics", icon:"⌨️"},
+{id:82, name:"Power Bank", price:999, category:"Electronics", icon:"🔋"},
+{id:83, name:"Stylish Hoodie", price:1199, category:"Fashion", icon:"🧥"},
+{id:84, name:"Women's Kurti", price:799, category:"Fashion", icon:"👗"},
+{id:85, name:"Leather Handbag", price:1499, category:"Accessories", icon:"👜"},
+{id:86, name:"Analog Watch", price:1299, category:"Accessories", icon:"⌚"},
+{id:87, name:"Vitamin C Face Wash", price:299, category:"Personal Care", icon:"🧴"},
+{id:88, name:"Aloe Vera Gel", price:199, category:"Personal Care", icon:"🌿"},
+{id:89, name:"Sunscreen SPF 50", price:399, category:"Personal Care", icon:"☀️"}
 ];
 
 
