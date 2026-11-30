@@ -88,9 +88,35 @@ const products = [
 {id:86, name:"Analog Watch", price:1299, category:"Accessories", icon:"⌚"},
 {id:87, name:"Vitamin C Face Wash", price:299, category:"Personal Care", icon:"🧴"},
 {id:88, name:"Aloe Vera Gel", price:199, category:"Personal Care", icon:"🌿"},
-{id:89, name:"Sunscreen SPF 50", price:399, category:"Personal Care", icon:"☀️"}
-];
+{id:89, name:"Sunscreen SPF 50", price:399, category:"Personal Care", icon:"☀️"},
 
+
+// NEW 20 PRODUCTS (90-109)
+
+{id:90, name:"Smart LED Bulb", price:399, category:"Electronics", icon:"💡"},
+{id:91, name:"Wireless Charger", price:899, category:"Electronics", icon:"🔌"},
+{id:92, name:"Mini Projector", price:4999, category:"Electronics", icon:"📽️"},
+{id:93, name:"USB Hub", price:599, category:"Electronics", icon:"🔗"},
+{id:94, name:"Neckband Earphones", price:799, category:"Electronics", icon:"🎧"},
+
+{id:95, name:"Printed Summer Dress", price:999, category:"Fashion", icon:"👗"},
+{id:96, name:"Cotton Shirt", price:699, category:"Fashion", icon:"👔"},
+{id:97, name:"Cargo Pants", price:1199, category:"Fashion", icon:"👖"},
+{id:98, name:"Running Shoes", price:1799, category:"Fashion", icon:"👟"},
+{id:99, name:"Winter Sweater", price:1099, category:"Fashion", icon:"🧶"},
+
+{id:100, name:"Travel Backpack", price:1299, category:"Accessories", icon:"🎒"},
+{id:101, name:"Silver Pendant", price:599, category:"Accessories", icon:"📿"},
+{id:102, name:"Leather Belt", price:399, category:"Accessories", icon:"👖"},
+{id:103, name:"Hair Claw Clips", price:149, category:"Accessories", icon:"🎀"},
+{id:104, name:"Fashion Earrings", price:299, category:"Accessories", icon:"💎"},
+
+{id:105, name:"Hydrating Face Serum", price:499, category:"Personal Care", icon:"🧴"},
+{id:106, name:"Lip Balm", price:149, category:"Personal Care", icon:"💄"},
+{id:107, name:"Gentle Face Cleanser", price:299, category:"Personal Care", icon:"🫧"},
+{id:108, name:"Hand Cream", price:199, category:"Personal Care", icon:"🧴"},
+{id:109, name:"Hair Conditioner", price:349, category:"Personal Care", icon:"🧖"}
+];
 
 // =====================================
 // 2. PRODUCT IMAGE KEYWORDS
