@@ -423,26 +423,32 @@ function renderProducts() {
 
 
 // =====================================
-// 8. CATEGORY FILTER
+// 8. CATEGORY FILTER - CLICK FIX
 // =====================================
 
-document.querySelectorAll(".category-card").forEach(btn => {
-  btn.addEventListener("click", () => {
+document.addEventListener("click", function(event) {
 
-    document.querySelector(".category-card.active")
-      ?.classList.remove("active");
+  const btn = event.target.closest(".category-card");
 
-    btn.classList.add("active");
+  if (!btn) return;
 
-    activeCategory = btn.dataset.category;
+  activeCategory = btn.dataset.category;
 
-    renderProducts();
-
-    document.getElementById("products").scrollIntoView({
-      behavior: "smooth"
-    });
-
+  document.querySelectorAll(".category-card").forEach(card => {
+    card.classList.toggle("active", card === btn);
+    card.setAttribute(
+      "aria-pressed",
+      card === btn ? "true" : "false"
+    );
   });
+
+  renderProducts();
+
+  document.getElementById("products").scrollIntoView({
+    behavior: "smooth",
+    block: "start"
+  });
+
 });
 
 
