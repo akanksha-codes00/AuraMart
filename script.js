@@ -1,12 +1,8 @@
 "use strict";
 
-// =====================================
-// 1. ALL PRODUCTS - 58 PRODUCTS
-// =====================================
+// ================= PRODUCTS =================
 
 const products = [
-
-  // ELECTRONICS
   {id:1,name:"Wireless Headphones",price:1499,category:"Electronics",icon:"🎧"},
   {id:2,name:"Smart Watch",price:2199,category:"Electronics",icon:"⌚"},
   {id:7,name:"Bluetooth Speaker",price:1299,category:"Electronics",icon:"🔊"},
@@ -18,8 +14,15 @@ const products = [
   {id:55,name:"Wireless Mouse",price:349,category:"Electronics",icon:"🖱️"},
   {id:56,name:"Digital Alarm Clock",price:299,category:"Electronics",icon:"⏰"},
   {id:57,name:"LED Desk Light",price:349,category:"Electronics",icon:"💡"},
+  {id:80,name:"Bluetooth Speaker",price:1299,category:"Electronics",icon:"🔊"},
+  {id:81,name:"Gaming Keyboard",price:1799,category:"Electronics",icon:"⌨️"},
+  {id:82,name:"Power Bank",price:999,category:"Electronics",icon:"🔋"},
+  {id:90,name:"Smart LED Bulb",price:399,category:"Electronics",icon:"💡"},
+  {id:91,name:"Wireless Charger",price:899,category:"Electronics",icon:"🔌"},
+  {id:92,name:"Mini Projector",price:4999,category:"Electronics",icon:"📽️"},
+  {id:93,name:"USB Hub",price:599,category:"Electronics",icon:"🔗"},
+  {id:94,name:"Neckband Earphones",price:799,category:"Electronics",icon:"🎧"},
 
-  // FASHION
   {id:4,name:"Casual Sneakers",price:1799,category:"Fashion",icon:"👟"},
   {id:5,name:"Classic Sunglasses",price:799,category:"Fashion",icon:"🕶️"},
   {id:30,name:"Women's Printed Kurti",price:399,category:"Fashion",icon:"👗"},
@@ -32,8 +35,14 @@ const products = [
   {id:37,name:"Women's Western Dress",price:549,category:"Fashion",icon:"👗"},
   {id:38,name:"Denim Jeans",price:699,category:"Fashion",icon:"👖"},
   {id:39,name:"Women's Night Suit",price:499,category:"Fashion",icon:"🌙"},
+  {id:83,name:"Stylish Hoodie",price:1199,category:"Fashion",icon:"🧥"},
+  {id:84,name:"Women's Kurti",price:799,category:"Fashion",icon:"👗"},
+  {id:95,name:"Printed Summer Dress",price:999,category:"Fashion",icon:"👗"},
+  {id:96,name:"Cotton Shirt",price:699,category:"Fashion",icon:"👔"},
+  {id:97,name:"Cargo Pants",price:1199,category:"Fashion",icon:"👖"},
+  {id:98,name:"Running Shoes",price:1799,category:"Fashion",icon:"👟"},
+  {id:99,name:"Winter Sweater",price:1099,category:"Fashion",icon:"🧶"},
 
-  // ACCESSORIES
   {id:3,name:"Stylish Backpack",price:999,category:"Accessories",icon:"🎒"},
   {id:6,name:"Travel Bottle",price:499,category:"Accessories",icon:"🧴"},
   {id:8,name:"Fashion Watch",price:1599,category:"Accessories",icon:"⌚"},
@@ -49,515 +58,430 @@ const products = [
   {id:49,name:"Makeup Organizer",price:299,category:"Accessories",icon:"🧴"},
   {id:58,name:"Mobile Back Cover",price:149,category:"Accessories",icon:"📱"},
   {id:59,name:"Travel Jewellery Box",price:249,category:"Accessories",icon:"💍"},
+  {id:85,name:"Leather Handbag",price:1499,category:"Accessories",icon:"👜"},
+  {id:86,name:"Analog Watch",price:1299,category:"Accessories",icon:"⌚"},
+  {id:100,name:"Travel Backpack",price:1299,category:"Accessories",icon:"🎒"},
+  {id:101,name:"Silver Pendant",price:599,category:"Accessories",icon:"📿"},
+  {id:102,name:"Leather Belt",price:399,category:"Accessories",icon:"👖"},
+  {id:103,name:"Hair Claw Clips",price:149,category:"Accessories",icon:"🎀"},
+  {id:104,name:"Fashion Earrings",price:299,category:"Accessories",icon:"💎"},
 
-  // PERSONAL CARE
   {id:60,name:"Face Wash",price:199,category:"Personal Care",icon:"🧴"},
   {id:61,name:"Body Lotion",price:249,category:"Personal Care",icon:"🧴"},
   {id:62,name:"Hair Shampoo",price:179,category:"Personal Care",icon:"🫧"},
   {id:63,name:"Hair Conditioner",price:199,category:"Personal Care",icon:"🧖"},
   {id:64,name:"Hand Wash",price:99,category:"Personal Care",icon:"🧼"},
+  {id:87,name:"Vitamin C Face Wash",price:299,category:"Personal Care",icon:"🧴"},
+  {id:88,name:"Aloe Vera Gel",price:199,category:"Personal Care",icon:"🌿"},
+  {id:89,name:"Sunscreen SPF 50",price:399,category:"Personal Care",icon:"☀️"},
+  {id:105,name:"Hydrating Face Serum",price:499,category:"Personal Care",icon:"🧴"},
+  {id:106,name:"Lip Balm",price:149,category:"Personal Care",icon:"💄"},
+  {id:107,name:"Gentle Face Cleanser",price:299,category:"Personal Care",icon:"🫧"},
+  {id:108,name:"Hand Cream",price:199,category:"Personal Care",icon:"🧴"},
+  {id:109,name:"Hair Conditioner",price:349,category:"Personal Care",icon:"🧖"},
 
-  // HOME & LIVING
   {id:65,name:"Decorative Table Lamp",price:599,category:"Home & Living",icon:"💡"},
   {id:66,name:"Soft Cushion Set",price:399,category:"Home & Living",icon:"🛋️"},
   {id:67,name:"Wall Clock",price:499,category:"Home & Living",icon:"🕰️"},
   {id:68,name:"Storage Organizer",price:299,category:"Home & Living",icon:"🧺"},
   {id:69,name:"Decorative Flower Vase",price:349,category:"Home & Living",icon:"🏺"},
 
-  // BEAUTY
   {id:70,name:"Lipstick",price:249,category:"Beauty",icon:"💄"},
   {id:71,name:"Nail Paint Set",price:199,category:"Beauty",icon:"💅"},
   {id:72,name:"Face Serum",price:399,category:"Beauty",icon:"✨"},
   {id:73,name:"Makeup Kit",price:599,category:"Beauty",icon:"💋"},
   {id:74,name:"Compact Powder",price:249,category:"Beauty",icon:"🪞"},
 
-  // SPORTS & FITNESS
   {id:75,name:"Yoga Mat",price:499,category:"Sports & Fitness",icon:"🧘"},
   {id:76,name:"Skipping Rope",price:149,category:"Sports & Fitness",icon:"🏃"},
   {id:77,name:"Gym Water Bottle",price:299,category:"Sports & Fitness",icon:"🥤"},
   {id:78,name:"Sports Bag",price:699,category:"Sports & Fitness",icon:"🎒"},
-  {id:79,name:"Fitness Resistance Bands",price:249,category:"Sports & Fitness",icon:"💪"},
-  // NEW PRODUCTS (80-89)
-
-{id:80, name:"Bluetooth Speaker", price:1299, category:"Electronics", icon:"🔊"},
-{id:81, name:"Gaming Keyboard", price:1799, category:"Electronics", icon:"⌨️"},
-{id:82, name:"Power Bank", price:999, category:"Electronics", icon:"🔋"},
-{id:83, name:"Stylish Hoodie", price:1199, category:"Fashion", icon:"🧥"},
-{id:84, name:"Women's Kurti", price:799, category:"Fashion", icon:"👗"},
-{id:85, name:"Leather Handbag", price:1499, category:"Accessories", icon:"👜"},
-{id:86, name:"Analog Watch", price:1299, category:"Accessories", icon:"⌚"},
-{id:87, name:"Vitamin C Face Wash", price:299, category:"Personal Care", icon:"🧴"},
-{id:88, name:"Aloe Vera Gel", price:199, category:"Personal Care", icon:"🌿"},
-{id:89, name:"Sunscreen SPF 50", price:399, category:"Personal Care", icon:"☀️"},
-
-
-// NEW 20 PRODUCTS (90-109)
-
-{id:90, name:"Smart LED Bulb", price:399, category:"Electronics", icon:"💡"},
-{id:91, name:"Wireless Charger", price:899, category:"Electronics", icon:"🔌"},
-{id:92, name:"Mini Projector", price:4999, category:"Electronics", icon:"📽️"},
-{id:93, name:"USB Hub", price:599, category:"Electronics", icon:"🔗"},
-{id:94, name:"Neckband Earphones", price:799, category:"Electronics", icon:"🎧"},
-
-{id:95, name:"Printed Summer Dress", price:999, category:"Fashion", icon:"👗"},
-{id:96, name:"Cotton Shirt", price:699, category:"Fashion", icon:"👔"},
-{id:97, name:"Cargo Pants", price:1199, category:"Fashion", icon:"👖"},
-{id:98, name:"Running Shoes", price:1799, category:"Fashion", icon:"👟"},
-{id:99, name:"Winter Sweater", price:1099, category:"Fashion", icon:"🧶"},
-
-{id:100, name:"Travel Backpack", price:1299, category:"Accessories", icon:"🎒"},
-{id:101, name:"Silver Pendant", price:599, category:"Accessories", icon:"📿"},
-{id:102, name:"Leather Belt", price:399, category:"Accessories", icon:"👖"},
-{id:103, name:"Hair Claw Clips", price:149, category:"Accessories", icon:"🎀"},
-{id:104, name:"Fashion Earrings", price:299, category:"Accessories", icon:"💎"},
-
-{id:105, name:"Hydrating Face Serum", price:499, category:"Personal Care", icon:"🧴"},
-{id:106, name:"Lip Balm", price:149, category:"Personal Care", icon:"💄"},
-{id:107, name:"Gentle Face Cleanser", price:299, category:"Personal Care", icon:"🫧"},
-{id:108, name:"Hand Cream", price:199, category:"Personal Care", icon:"🧴"},
-{id:109, name:"Hair Conditioner", price:349, category:"Personal Care", icon:"🧖"}
+  {id:79,name:"Fitness Resistance Bands",price:249,category:"Sports & Fitness",icon:"💪"}
 ];
 
-// =====================================
-// 2. PRODUCT IMAGE KEYWORDS
-// =====================================
+// ================= BASIC FUNCTIONS =================
 
-const imageTags = {
-  1:"wireless headphones",
-  2:"smart watch",
-  3:"backpack",
-  4:"casual sneakers",
-  5:"sunglasses",
-  6:"water bottle",
-  7:"bluetooth speaker",
-  8:"wrist watch",
+const $ = id => document.getElementById(id);
 
-  30:"women kurti",
-  31:"floral kurti",
-  32:"women casual top",
-  33:"indian saree",
-  34:"women palazzo",
-  35:"men casual shirt",
-  36:"men t shirt",
-  37:"women dress",
-  38:"denim jeans",
-  39:"women night suit",
+const money = value =>
+  "₹" + Number(value).toLocaleString("en-IN");
 
-  40:"fashion earrings",
-  41:"women handbag",
-  42:"hair clips",
-  43:"fashion bracelet",
-  44:"women wallet",
-  45:"makeup brushes",
-  46:"fashion necklace",
-  47:"sling bag",
-  48:"hair band",
-  49:"makeup organizer",
-
-  50:"wireless earbuds",
-  51:"LED night lamp",
-  52:"mobile phone stand",
-  53:"USB cable",
-  54:"portable mini fan",
-  55:"wireless computer mouse",
-  56:"digital alarm clock",
-  57:"LED desk lamp",
-  58:"mobile phone case",
-  59:"jewellery box",
-
-  60:"face wash bottle",
-  61:"body lotion bottle",
-  62:"shampoo bottle",
-  63:"hair conditioner bottle",
-  64:"hand wash bottle",
-
-  65:"decorative table lamp",
-  66:"decorative cushions",
-  67:"modern wall clock",
-  68:"storage organizer",
-  69:"flower vase",
-
-  70:"lipstick makeup",
-  71:"nail polish set",
-  72:"face serum bottle",
-  73:"makeup kit",
-  74:"compact powder",
-
-  75:"yoga mat",
-  76:"skipping rope",
-  77:"gym water bottle",
-  78:"sports bag",
-  79:"fitness resistance bands"
-};
-
-
-// =====================================
-// 3. PRODUCT IMAGE FUNCTION
-// =====================================
-
-function productImage(p) {
-  const tag = imageTags[p.id] || p.name;
-
-  return `
-    <img
-      src="https://loremflickr.com/600/700/${encodeURIComponent(tag)}"
-      alt="${p.name}"
-      loading="lazy"
-      onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
-    >
-    <span class="image-fallback" style="display:none">
-      ${p.icon}
-    </span>
-  `;
-}
-
-
-// =====================================
-// 4. LOCAL STORAGE
-// =====================================
-
-function loadData(key, fallback) {
+const safeRead = (key, fallback) => {
   try {
-    const data = JSON.parse(localStorage.getItem(key));
-    return Array.isArray(data) ? data : fallback;
+    const parsed = JSON.parse(localStorage.getItem(key));
+    return Array.isArray(parsed) ? parsed : fallback;
   } catch {
     return fallback;
   }
-}
+};
 
-let cart = loadData("auraCart", []);
-let wishlist = loadData("auraWishlist", []);
+// ================= LOCAL STORAGE =================
 
-cart = cart
-  .filter(item =>
-    products.some(p => p.id === Number(item.id)) &&
-    Number.isFinite(Number(item.qty)) &&
-    Number(item.qty) > 0
-  )
-  .map(item => ({
-    id: Number(item.id),
-    qty: Math.floor(Number(item.qty))
-  }));
+let cart = safeRead("auraCart", [])
+  .filter(x => products.some(p => p.id === Number(x.id)) && Number(x.qty) > 0)
+  .map(x => ({id:Number(x.id),qty:Math.floor(Number(x.qty))}));
 
-wishlist = [...new Set(
-  wishlist
+let wishlist = [...new Set(
+  safeRead("auraWishlist", [])
     .map(Number)
     .filter(id => products.some(p => p.id === id))
 )];
 
-let activeCategory = "All";
+let recentlyViewed = [...new Set(
+  safeRead("auraRecent", [])
+    .map(Number)
+    .filter(id => products.some(p => p.id === id))
+)].slice(0,4);
 
-const money = n =>
-  "₹" + Number(n).toLocaleString("en-IN");
+let activeCategory = "All";
+let toastTimer;
+
+// ================= SAVE DATA =================
 
 function saveData() {
-  try {
-    localStorage.setItem("auraCart", JSON.stringify(cart));
-    localStorage.setItem("auraWishlist", JSON.stringify(wishlist));
-  } catch (error) {
-    console.error("Could not save shopping data:", error);
-  }
+  localStorage.setItem("auraCart", JSON.stringify(cart));
+  localStorage.setItem("auraWishlist", JSON.stringify(wishlist));
+  localStorage.setItem("auraRecent", JSON.stringify(recentlyViewed));
 }
 
+// ================= PRODUCT IMAGE =================
 
-// =====================================
-// 5. PRODUCT CARD
-// =====================================
+function imageMarkup(p, extraClass="") {
+  const keywords = encodeURIComponent(
+    p.name.toLowerCase()
+      .replace(/[^a-z0-9 ]/g,"")
+      .replaceAll(" ","-")
+  );
+
+  return `
+    <img class="${extraClass}"
+      src="https://loremflickr.com/500/500/${keywords}"
+      alt="${p.name}"
+      loading="lazy"
+      onerror="this.style.display='none';this.nextElementSibling.hidden=false">
+
+    <span class="image-fallback" hidden>${p.icon}</span>
+  `;
+}
+
+// ================= PRODUCT CARD =================
 
 function productCard(p) {
   const liked = wishlist.includes(p.id);
 
   return `
-    <div class="product-card">
+    <article class="product-card">
 
       <div class="product-image">
-        ${productImage(p)}
+        ${imageMarkup(p)}
+
+        <span class="product-badge">Popular pick</span>
+
+        <button class="product-wish ${liked ? "liked" : ""}"
+          data-wish="${p.id}">
+          ${liked ? "♥" : "♡"}
+        </button>
       </div>
 
       <h3>${p.name}</h3>
 
-      <p class="price">${money(p.price)}</p>
-
-      <div class="card-actions">
-
-        <button data-add="${p.id}">
-          Add to Cart
-        </button>
-
-        <button class="wish-btn" data-wish="${p.id}">
-          ${liked ? "♥" : "♡"}
-        </button>
-
+      <div class="product-meta">
+        <span class="price">${money(p.price)}</span>
+        <span class="rating">★ 4.8</span>
       </div>
 
-      <button data-view="${p.id}" class="view-btn">
-        View Details
-      </button>
+      <div class="card-actions">
+        <button class="add-btn" data-add="${p.id}">
+          Add to bag
+        </button>
 
-    </div>
+        <button class="view-btn" data-view="${p.id}">
+          Quick view
+        </button>
+      </div>
+
+    </article>
   `;
 }
 
-
-// =====================================
-// 6. PRODUCT DETAILS MODAL
-// =====================================
-
-const modal = document.createElement("div");
-modal.id = "product-modal";
-
-modal.style.cssText = `
-  display:none;
-  position:fixed;
-  inset:0;
-  background:rgba(0,0,0,.75);
-  z-index:9999;
-  justify-content:center;
-  align-items:center;
-  padding:20px;
-`;
-
-modal.innerHTML = `
-  <div style="
-    background:white;
-    color:#222;
-    padding:25px;
-    border-radius:15px;
-    max-width:380px;
-    width:100%;
-    text-align:center;
-    position:relative;
-    max-height:90vh;
-    overflow:auto;
-  ">
-
-    <button id="close-modal" style="
-      position:absolute;
-      right:12px;
-      top:10px;
-      border:0;
-      background:none;
-      font-size:26px;
-      cursor:pointer;
-    ">×</button>
-
-    <div id="modal-content"></div>
-
-  </div>
-`;
-
-document.body.appendChild(modal);
-
-function showProductDetails(id) {
-  const p = products.find(item => item.id === Number(id));
-  const content = document.getElementById("modal-content");
-
-  if (!p) return;
-
-  content.innerHTML = `
-    <div class="product-image">
-      ${productImage(p)}
-    </div>
-
-    <h2>${p.name}</h2>
-    <p>Category: ${p.category}</p>
-
-    <h3 style="color:#8b5cf6">
-      ${money(p.price)}
-    </h3>
-
-    <button data-add="${p.id}">
-      Add to Cart
-    </button>
-  `;
-
-  modal.style.display = "flex";
-}
-
-document.getElementById("close-modal").addEventListener("click", () => {
-  modal.style.display = "none";
-});
-
-modal.addEventListener("click", event => {
-  if (event.target === modal) {
-    modal.style.display = "none";
-  }
-});
-
-
-// =====================================
-// 7. RENDER PRODUCTS
-// =====================================
+// ================= SHOW PRODUCTS =================
 
 function renderProducts() {
-  const search = document.getElementById("search").value
-    .toLowerCase()
-    .trim();
 
-  const sort = document.getElementById("sort").value;
+  const search = $("search").value.trim().toLowerCase();
+  const sort = $("sort").value;
 
-  let list = products.filter(p => {
-    const matchesSearch =
-      p.name.toLowerCase().includes(search);
-
-    const matchesCategory =
-      activeCategory === "All" ||
-      p.category === activeCategory;
-
-    return matchesSearch && matchesCategory;
-  });
+  let list = products.filter(p =>
+    (activeCategory === "All" || p.category === activeCategory) &&
+    (
+      p.name.toLowerCase().includes(search) ||
+      p.category.toLowerCase().includes(search)
+    )
+  );
 
   if (sort === "low") {
-    list.sort((a, b) => a.price - b.price);
+    list.sort((a,b) => a.price-b.price);
   }
 
   if (sort === "high") {
-    list.sort((a, b) => b.price - a.price);
+    list.sort((a,b) => b.price-a.price);
   }
 
-  document.getElementById("product-list").innerHTML =
-    list.length
-      ? list.map(productCard).join("")
-      : `<p class="empty">No products found.</p>`;
+  if (sort === "name") {
+    list.sort((a,b) => a.name.localeCompare(b.name));
+  }
+
+  $("product-list").innerHTML = list.length
+    ? list.map(productCard).join("")
+    : `<p class="empty">No products found.</p>`;
+
+  $("product-total").textContent =
+    `${list.length} products`;
+
+  $("filter-label").textContent =
+    `${activeCategory === "All" ? "All categories" : activeCategory}${search ? ` · Search: “${search}”` : ""}`;
 }
 
-
-// =====================================
-// 8. CATEGORY FILTER - CLICK FIX
-// =====================================
-
-document.addEventListener("click", function(event) {
-
-  const btn = event.target.closest(".category-card");
-
-  if (!btn) return;
-
-  activeCategory = btn.dataset.category;
-
-  document.querySelectorAll(".category-card").forEach(card => {
-    card.classList.toggle("active", card === btn);
-    card.setAttribute(
-      "aria-pressed",
-      card === btn ? "true" : "false"
-    );
-  });
-
-  renderProducts();
-
-  document.getElementById("products").scrollIntoView({
-    behavior: "smooth",
-    block: "start"
-  });
-
-});
-
-
-// =====================================
-// 9. WISHLIST
-// =====================================
+// ================= WISHLIST =================
 
 function renderWishlist() {
-  const list = products.filter(p => wishlist.includes(p.id));
 
-  document.getElementById("wishlist-list").innerHTML =
-    list.length
-      ? list.map(productCard).join("")
-      : `<p class="empty">Your wishlist is empty ♡</p>`;
+  const list = products.filter(p =>
+    wishlist.includes(p.id)
+  );
 
-  document.getElementById("wish-count").textContent =
-    wishlist.length;
+  $("wishlist-list").innerHTML = list.length
+    ? list.map(productCard).join("")
+    : `<p class="empty">Your wishlist is empty.</p>`;
+
+  $("wish-count").textContent = wishlist.length;
 }
 
-
-// =====================================
-// 10. CART
-// =====================================
+// ================= CART =================
 
 function renderCart() {
-  const container = document.getElementById("cart-items");
 
-  document.getElementById("cart-count").textContent =
-    cart.reduce((sum, item) => sum + item.qty, 0);
+  $("cart-count").textContent =
+    cart.reduce((sum,item) => sum+item.qty,0);
 
-  if (!cart.length) {
-    container.innerHTML =
-      `<p class="empty">Your cart is empty. Start shopping!</p>`;
-  } else {
-    container.innerHTML = cart.map(item => {
-      const p = products.find(x => x.id === item.id);
+  $("cart-items").innerHTML = cart.length
+    ? cart.map(item => {
 
-      if (!p) return "";
+        const p = products.find(x => x.id === item.id);
 
-      return `
-        <div class="cart-item">
+        return `
+          <div class="cart-item">
 
-          <div class="cart-product-image">
-            ${productImage(p)}
+            <div class="cart-thumb">
+              ${imageMarkup(p)}
+            </div>
+
+            <div>
+              <h3>${p.name}</h3>
+              <p>${money(p.price)} each</p>
+            </div>
+
+            <div class="quantity">
+              <button data-minus="${p.id}">−</button>
+              <b>${item.qty}</b>
+              <button data-plus="${p.id}">+</button>
+            </div>
+
+            <button class="remove-btn"
+              data-remove="${p.id}">
+              Remove
+            </button>
+
           </div>
+        `;
 
-          <div>
-            <strong>${p.name}</strong>
-            <p>${money(p.price)}</p>
-          </div>
+      }).join("")
+    : `<p class="empty">Your shopping bag is empty.</p>`;
 
-          <div class="quantity">
-            <button data-minus="${p.id}">−</button>
-            <span>${item.qty}</span>
-            <button data-plus="${p.id}">+</button>
-          </div>
-
-          <strong>
-            ${money(p.price * item.qty)}
-          </strong>
-
-          <button class="remove-btn" data-remove="${p.id}">
-            Remove
-          </button>
-
-        </div>
-      `;
-    }).join("");
-  }
-
-  const subtotal = cart.reduce((sum, item) => {
-    const p = products.find(x => x.id === item.id);
-    return sum + (p ? p.price * item.qty : 0);
-  }, 0);
+  const subtotal = cart.reduce((sum,item) =>
+    sum + products.find(p => p.id === item.id).price * item.qty,0
+  );
 
   const delivery =
-    subtotal > 0 ? (subtotal >= 999 ? 0 : 50) : 0;
+    subtotal === 0 ? 0 :
+    subtotal >= 999 ? 0 : 50;
 
-  document.getElementById("subtotal").textContent =
-    money(subtotal);
+  $("subtotal").textContent = money(subtotal);
 
-  document.getElementById("delivery").textContent =
-    delivery === 0 && subtotal > 0 ? "FREE" : money(delivery);
+  $("delivery").textContent =
+    delivery === 0 && subtotal > 0
+      ? "FREE"
+      : money(delivery);
 
-  document.getElementById("total").textContent =
-    money(subtotal + delivery);
+  $("total").textContent =
+    money(subtotal+delivery);
 
-  document.getElementById("checkout-btn").disabled =
-    cart.length === 0;
+  $("delivery-note").textContent =
+    subtotal === 0
+      ? "Add items to get started."
+      : subtotal >= 999
+        ? "Great! Your delivery is free."
+        : `Add ${money(999-subtotal)} more for free delivery.`;
+
+  $("checkout-btn").disabled = cart.length === 0;
 }
 
+// ================= RECENTLY VIEWED =================
 
-// =====================================
-// 11. REFRESH ALL
-// =====================================
+function renderRecent() {
+
+  const list = recentlyViewed
+    .map(id => products.find(p => p.id === id))
+    .filter(Boolean);
+
+  $("recent-section").hidden = !list.length;
+
+  $("recent-list").innerHTML =
+    list.map(productCard).join("");
+}
+
+// ================= REFRESH =================
 
 function refresh() {
   saveData();
   renderProducts();
   renderWishlist();
   renderCart();
+  renderRecent();
 }
 
+// ================= TOAST MESSAGE =================
 
-// =====================================
-// 12. ALL BUTTON ACTIONS
-// =====================================
+function showToast(message) {
+
+  const toast = $("toast");
+
+  toast.textContent = message;
+  toast.classList.add("show");
+
+  clearTimeout(toastTimer);
+
+  toastTimer = setTimeout(() => {
+    toast.classList.remove("show");
+  },2200);
+}
+
+// ================= ADD TO CART =================
+
+function addToCart(id) {
+
+  const item = cart.find(x => x.id === id);
+
+  if (item) {
+    item.qty++;
+  } else {
+    cart.push({id,qty:1});
+  }
+
+  refresh();
+
+  showToast("Added to your shopping bag ♡");
+}
+
+// ================= WISHLIST TOGGLE =================
+
+function toggleWishlist(id) {
+
+  wishlist = wishlist.includes(id)
+    ? wishlist.filter(x => x !== id)
+    : [...wishlist,id];
+
+  refresh();
+
+  showToast(
+    wishlist.includes(id)
+      ? "Saved to your wishlist ♡"
+      : "Removed from wishlist"
+  );
+}
+
+// ================= PRODUCT DETAILS =================
+
+function showProductDetails(id) {
+
+  const p = products.find(x => x.id === id);
+
+  if (!p) return;
+
+  recentlyViewed = [
+    id,
+    ...recentlyViewed.filter(x => x !== id)
+  ].slice(0,4);
+
+  saveData();
+  renderRecent();
+
+  $("modal-content").innerHTML = `
+    <div class="product-image">
+      ${imageMarkup(p)}
+    </div>
+
+    <p class="eyebrow">${p.category}</p>
+
+    <h2>${p.name}</h2>
+
+    <p>
+      One of our lovely AuraMart finds.
+      Add it to your bag or save it to your wishlist.
+    </p>
+
+    <div class="price">${money(p.price)}</div>
+
+    <button class="btn btn-primary full-btn"
+      data-add="${p.id}">
+      Add to bag
+    </button>
+  `;
+
+  $("product-modal").classList.add("open");
+
+  $("product-modal").setAttribute("aria-hidden","false");
+}
+
+function closeModal() {
+
+  $("product-modal").classList.remove("open");
+
+  $("product-modal").setAttribute("aria-hidden","true");
+}
+
+// ================= ALL CLICK EVENTS =================
 
 document.addEventListener("click", event => {
+
+  const category = event.target.closest(".category-card");
+
+  if (category) {
+
+    activeCategory = category.dataset.category;
+
+    document.querySelectorAll(".category-card")
+      .forEach(card => {
+
+        const selected =
+          card.dataset.category === activeCategory;
+
+        card.classList.toggle("active",selected);
+
+        card.setAttribute(
+          "aria-pressed",
+          String(selected)
+        );
+      });
+
+    renderProducts();
+
+    $("products").scrollIntoView({
+      behavior:"smooth"
+    });
+
+    return;
+  }
 
   const add = event.target.closest("[data-add]");
   const wish = event.target.closest("[data-wish]");
@@ -566,49 +490,20 @@ document.addEventListener("click", event => {
   const minus = event.target.closest("[data-minus]");
   const remove = event.target.closest("[data-remove]");
 
-  // VIEW DETAILS
-  if (view) {
-    showProductDetails(view.dataset.view);
-  }
-
-  // ADD TO CART
   if (add) {
-    const id = Number(add.dataset.add);
-
-    if (!products.some(p => p.id === id)) {
-      alert("Product not found!");
-      return;
-    }
-
-    const item = cart.find(x => x.id === id);
-
-    if (item) {
-      item.qty++;
-    } else {
-      cart.push({id, qty:1});
-    }
-
-    modal.style.display = "none";
-
-    refresh();
-    alert("Product added to your cart!");
+    addToCart(Number(add.dataset.add));
   }
 
-  // WISHLIST
   if (wish) {
-    const id = Number(wish.dataset.wish);
-
-    if (wishlist.includes(id)) {
-      wishlist = wishlist.filter(x => x !== id);
-    } else {
-      wishlist.push(id);
-    }
-
-    refresh();
+    toggleWishlist(Number(wish.dataset.wish));
   }
 
-  // INCREASE QUANTITY
+  if (view) {
+    showProductDetails(Number(view.dataset.view));
+  }
+
   if (plus) {
+
     const item = cart.find(
       x => x.id === Number(plus.dataset.plus)
     );
@@ -618,10 +513,11 @@ document.addEventListener("click", event => {
     refresh();
   }
 
-  // DECREASE QUANTITY
   if (minus) {
-    const id = Number(minus.dataset.minus);
-    const item = cart.find(x => x.id === id);
+
+    const item = cart.find(
+      x => x.id === Number(minus.dataset.minus)
+    );
 
     if (item) item.qty--;
 
@@ -630,108 +526,176 @@ document.addEventListener("click", event => {
     refresh();
   }
 
-  // REMOVE FROM CART
   if (remove) {
-    const id = Number(remove.dataset.remove);
 
-    cart = cart.filter(x => x.id !== id);
+    cart = cart.filter(
+      x => x.id !== Number(remove.dataset.remove)
+    );
 
     refresh();
+
+    showToast("Item removed from your bag");
   }
 
 });
 
+// ================= SEARCH & SORT =================
 
-// =====================================
-// 13. SEARCH AND SORT
-// =====================================
+$("search").addEventListener("input",renderProducts);
 
-document.getElementById("search").addEventListener(
-  "input",
-  renderProducts
-);
+$("sort").addEventListener("change",renderProducts);
 
-document.getElementById("sort").addEventListener(
-  "change",
-  renderProducts
-);
+$("clear-search").addEventListener("click",() => {
 
+  $("search").value = "";
 
-// =====================================
-// 14. CHECKOUT
-// =====================================
-
-document.getElementById("checkout-btn").addEventListener("click", () => {
-
-  if (!cart.length) return;
-
-  document.getElementById("checkout").scrollIntoView({
-    behavior: "smooth"
-  });
-
+  renderProducts();
 });
 
-document.getElementById("checkout-form").addEventListener("submit", event => {
+// ================= RESET FILTERS =================
+
+$("reset-filters").addEventListener("click",() => {
+
+  activeCategory = "All";
+
+  $("search").value = "";
+  $("sort").value = "default";
+
+  document.querySelectorAll(".category-card")
+    .forEach(card => {
+
+      const selected =
+        card.dataset.category === "All";
+
+      card.classList.toggle("active",selected);
+
+      card.setAttribute(
+        "aria-pressed",
+        String(selected)
+      );
+    });
+
+  renderProducts();
+});
+
+// ================= MODAL =================
+
+$("close-modal").addEventListener("click",closeModal);
+
+$("product-modal").addEventListener("click",e => {
+
+  if (e.target === $("product-modal")) {
+    closeModal();
+  }
+});
+
+document.addEventListener("keydown",e => {
+
+  if (e.key === "Escape") {
+    closeModal();
+  }
+});
+
+// ================= CHECKOUT BUTTON =================
+
+$("checkout-btn").addEventListener("click",() => {
+
+  $("checkout").scrollIntoView({
+    behavior:"smooth"
+  });
+});
+
+// ================= CHECKOUT FORM =================
+
+$("checkout-form").addEventListener("submit",event => {
 
   event.preventDefault();
 
   if (!cart.length) {
-    alert("Your cart is empty!");
+    showToast("Your shopping bag is empty");
     return;
   }
 
-  const form = new FormData(event.target);
-  const name = form.get("name");
+  const name = new FormData(event.target).get("name");
 
-  const orderTotal =
-    document.getElementById("total").textContent;
+  const orderTotal = $("total").textContent;
 
-  document.getElementById("order-details").textContent =
-    `Thank you ${name}! Your demo order total is ${orderTotal}.`;
+  $("order-details").textContent =
+    `Thank you, ${name}! Your demo order total is ${orderTotal}. No payment has been processed.`;
 
   cart = [];
 
-  saveData();
-  renderCart();
+  refresh();
 
   event.target.hidden = true;
 
-  document.getElementById("order-success").hidden = false;
-
+  $("order-success").hidden = false;
 });
 
+// ================= CONTINUE SHOPPING =================
 
-// RESET CHECKOUT FOR NEXT DEMO ORDER
-document.querySelector("#order-success a").addEventListener("click", () => {
+$("continue-shopping").addEventListener("click",() => {
 
-  const form = document.getElementById("checkout-form");
+  $("checkout-form").reset();
 
-  form.reset();
-  form.hidden = false;
+  $("checkout-form").hidden = false;
 
-  document.getElementById("order-success").hidden = true;
-
+  $("order-success").hidden = true;
 });
 
+// ================= CONTACT FORM =================
 
-// =====================================
-// 15. CONTACT FORM
-// =====================================
-
-document.getElementById("contact-form").addEventListener("submit", event => {
+$("contact-form").addEventListener("submit",event => {
 
   event.preventDefault();
 
-  document.getElementById("contact-status").textContent =
-    "Thank you! Your demo message has been submitted locally.";
+  $("contact-status").textContent =
+    "Thank you! Your demo message has been submitted in this browser.";
 
   event.target.reset();
-
 });
 
+// ================= DARK MODE =================
 
-// =====================================
-// 16. INITIAL LOAD
-// =====================================
+$("theme-toggle").addEventListener("click",() => {
+
+  document.body.classList.toggle("dark");
+
+  const dark =
+    document.body.classList.contains("dark");
+
+  $("theme-toggle").textContent =
+    dark ? "☀" : "☾";
+
+  localStorage.setItem(
+    "auraTheme",
+    dark ? "dark" : "light"
+  );
+});
+
+if (localStorage.getItem("auraTheme") === "dark") {
+
+  document.body.classList.add("dark");
+
+  $("theme-toggle").textContent = "☀";
+}
+
+// ================= MOBILE MENU =================
+
+$("menu-toggle").addEventListener("click",() => {
+
+  $("main-nav").classList.toggle("open");
+});
+
+document.querySelectorAll("#main-nav a")
+  .forEach(link => {
+
+    link.addEventListener("click",() => {
+      $("main-nav").classList.remove("open");
+    });
+
+  });
+
+// ================= START WEBSITE =================
 
 refresh();
