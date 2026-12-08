@@ -96,7 +96,72 @@ const products = [
   {id:76,name:"Skipping Rope",price:149,category:"Sports & Fitness",icon:"🏃"},
   {id:77,name:"Gym Water Bottle",price:299,category:"Sports & Fitness",icon:"🥤"},
   {id:78,name:"Sports Bag",price:699,category:"Sports & Fitness",icon:"🎒"},
-  {id:79,name:"Fitness Resistance Bands",price:249,category:"Sports & Fitness",icon:"💪"}
+  {id:79,name:"Fitness Resistance Bands",price:249,category:"Sports & Fitness",icon:"💪"},
+  // ===== NEW PRODUCTS: 110-159 =====
+
+  // ELECTRONICS
+  {id:110,name:"Smart LED Strip Lights",price:499,category:"Electronics",icon:"💡"},
+  {id:111,name:"Laptop Cooling Pad",price:799,category:"Electronics",icon:"💻"},
+  {id:112,name:"Wireless Gaming Mouse",price:599,category:"Electronics",icon:"🖱️"},
+  {id:113,name:"Mini Power Bank",price:699,category:"Electronics",icon:"🔋"},
+  {id:114,name:"HD Webcam",price:999,category:"Electronics",icon:"📷"},
+  {id:115,name:"Portable Bluetooth Keyboard",price:899,category:"Electronics",icon:"⌨️"},
+  {id:116,name:"Mobile Tripod Stand",price:349,category:"Electronics",icon:"📱"},
+  {id:117,name:"Digital Smart Watch",price:1599,category:"Electronics",icon:"⌚"},
+
+  // FASHION
+  {id:118,name:"Oversized T-Shirt",price:399,category:"Fashion",icon:"👕"},
+  {id:119,name:"Women's Denim Jacket",price:1199,category:"Fashion",icon:"🧥"},
+  {id:120,name:"Floral Maxi Dress",price:899,category:"Fashion",icon:"👗"},
+  {id:121,name:"Cotton Palazzo",price:499,category:"Fashion",icon:"👖"},
+  {id:122,name:"Printed Hoodie",price:999,category:"Fashion",icon:"🧥"},
+  {id:123,name:"Casual Loafers",price:899,category:"Fashion",icon:"👞"},
+  {id:124,name:"Ethnic Wear Suit",price:1299,category:"Fashion",icon:"👗"},
+  {id:125,name:"Winter Jacket",price:1499,category:"Fashion",icon:"🧥"},
+
+  // ACCESSORIES
+  {id:126,name:"Pearl Hair Clips",price:149,category:"Accessories",icon:"🎀"},
+  {id:127,name:"Mini Crossbody Bag",price:599,category:"Accessories",icon:"👜"},
+  {id:128,name:"Butterfly Pendant",price:249,category:"Accessories",icon:"🦋"},
+  {id:129,name:"Stylish Wrist Watch",price:999,category:"Accessories",icon:"⌚"},
+  {id:130,name:"Sunglasses Case",price:199,category:"Accessories",icon:"🕶️"},
+  {id:131,name:"Travel Makeup Pouch",price:299,category:"Accessories",icon:"👝"},
+  {id:132,name:"Charm Bracelet",price:199,category:"Accessories",icon:"📿"},
+
+  // PERSONAL CARE
+  {id:133,name:"Rose Water Toner",price:179,category:"Personal Care",icon:"🌹"},
+  {id:134,name:"Body Scrub",price:249,category:"Personal Care",icon:"🧴"},
+  {id:135,name:"Refreshing Face Mist",price:199,category:"Personal Care",icon:"💦"},
+  {id:136,name:"Hair Serum",price:299,category:"Personal Care",icon:"🫧"},
+  {id:137,name:"Moisturizing Hand Wash",price:149,category:"Personal Care",icon:"🧼"},
+  {id:138,name:"Body Butter",price:349,category:"Personal Care",icon:"🧴"},
+
+  // HOME & LIVING
+  {id:139,name:"Decorative Wall Art",price:499,category:"Home & Living",icon:"🖼️"},
+  {id:140,name:"Ceramic Coffee Mug Set",price:399,category:"Home & Living",icon:"☕"},
+  {id:141,name:"Fluffy Cushion",price:299,category:"Home & Living",icon:"🛋️"},
+  {id:142,name:"Artificial Plant Pot",price:249,category:"Home & Living",icon:"🪴"},
+  {id:143,name:"Fairy String Lights",price:349,category:"Home & Living",icon:"✨"},
+  {id:144,name:"Decorative Storage Basket",price:299,category:"Home & Living",icon:"🧺"},
+  {id:145,name:"Bedsheet Set",price:799,category:"Home & Living",icon:"🛏️"},
+
+  // BEAUTY
+  {id:146,name:"Blush Palette",price:299,category:"Beauty",icon:"🌸"},
+  {id:147,name:"Matte Lip Gloss",price:199,category:"Beauty",icon:"💄"},
+  {id:148,name:"Eyeshadow Palette",price:499,category:"Beauty",icon:"🎨"},
+  {id:149,name:"Makeup Setting Spray",price:349,category:"Beauty",icon:"✨"},
+  {id:150,name:"Nail Art Kit",price:249,category:"Beauty",icon:"💅"},
+  {id:151,name:"Highlighter Palette",price:299,category:"Beauty",icon:"🌟"},
+
+  // SPORTS & FITNESS
+  {id:152,name:"Adjustable Dumbbells",price:1499,category:"Sports & Fitness",icon:"🏋️"},
+  {id:153,name:"Yoga Block Set",price:299,category:"Sports & Fitness",icon:"🧘"},
+  {id:154,name:"Fitness Hand Gripper",price:199,category:"Sports & Fitness",icon:"💪"},
+  {id:155,name:"Sports Cap",price:249,category:"Sports & Fitness",icon:"🧢"},
+  {id:156,name:"Skipping Exercise Mat",price:399,category:"Sports & Fitness",icon:"🏃"},
+  {id:157,name:"Gym Gloves",price:299,category:"Sports & Fitness",icon:"🥊"},
+  {id:158,name:"Sports Knee Support",price:249,category:"Sports & Fitness",icon:"🏃"},
+  {id:159,name:"Fitness Resistance Kit",price:499,category:"Sports & Fitness",icon:"💪"}
 ];
 
 // ================= BASIC FUNCTIONS =================
