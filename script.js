@@ -161,7 +161,50 @@ const products = [
   {id:156,name:"Skipping Exercise Mat",price:399,category:"Sports & Fitness",icon:"🏃"},
   {id:157,name:"Gym Gloves",price:299,category:"Sports & Fitness",icon:"🥊"},
   {id:158,name:"Sports Knee Support",price:249,category:"Sports & Fitness",icon:"🏃"},
-  {id:159,name:"Fitness Resistance Kit",price:499,category:"Sports & Fitness",icon:"💪"}
+  {id:159,name:"Fitness Resistance Kit",price:499,category:"Sports & Fitness",icon:"💪"},
+  // ===== WINTER COLLECTION: 160-189 =====
+
+  // SWEATERS
+  {id:160,name:"Women's Woolen Sweater",price:799,category:"Fashion",icon:"🧶"},
+  {id:161,name:"Men's Classic Sweater",price:899,category:"Fashion",icon:"🧥"},
+  {id:162,name:"Cute Pink Sweater",price:699,category:"Fashion",icon:"🩷"},
+  {id:163,name:"High Neck Winter Sweater",price:849,category:"Fashion",icon:"🧶"},
+  {id:164,name:"Oversized Knit Sweater",price:999,category:"Fashion",icon:"🧥"},
+
+  // HOODIES & SWEATSHIRTS
+  {id:165,name:"Women's Fleece Hoodie",price:899,category:"Fashion",icon:"🧥"},
+  {id:166,name:"Men's Casual Hoodie",price:999,category:"Fashion",icon:"👕"},
+  {id:167,name:"Cute Printed Hoodie",price:799,category:"Fashion",icon:"🌸"},
+  {id:168,name:"Oversized Winter Sweatshirt",price:749,category:"Fashion",icon:"👚"},
+  {id:169,name:"Teddy Fleece Hoodie",price:1099,category:"Fashion",icon:"🧸"},
+
+  // JACKETS & COATS
+  {id:170,name:"Women's Puffer Jacket",price:1499,category:"Fashion",icon:"🧥"},
+  {id:171,name:"Men's Winter Jacket",price:1699,category:"Fashion",icon:"🧥"},
+  {id:172,name:"Women's Long Woolen Coat",price:1999,category:"Fashion",icon:"🧥"},
+  {id:173,name:"Denim Winter Jacket",price:1299,category:"Fashion",icon:"🧥"},
+  {id:174,name:"Fur Collar Jacket",price:1599,category:"Fashion",icon:"❄️"},
+
+  // CARDIGANS
+  {id:175,name:"Women's Knitted Cardigan",price:899,category:"Fashion",icon:"🧶"},
+  {id:176,name:"Cute Button Cardigan",price:799,category:"Fashion",icon:"🩷"},
+  {id:177,name:"Long Winter Cardigan",price:1099,category:"Fashion",icon:"🧥"},
+  {id:178,name:"Floral Knit Cardigan",price:949,category:"Fashion",icon:"🌸"},
+
+  // WINTER BOTTOM WEAR
+  {id:179,name:"Women's Woolen Leggings",price:399,category:"Fashion",icon:"👖"},
+  {id:180,name:"Fleece Winter Trousers",price:699,category:"Fashion",icon:"👖"},
+  {id:181,name:"Warm Jogger Pants",price:599,category:"Fashion",icon:"👖"},
+  {id:182,name:"Winter Palazzo Pants",price:649,category:"Fashion",icon:"👖"},
+
+  // WINTER ACCESSORIES
+  {id:183,name:"Woolen Muffler",price:299,category:"Accessories",icon:"🧣"},
+  {id:184,name:"Winter Woolen Cap",price:199,category:"Accessories",icon:"🧢"},
+  {id:185,name:"Warm Winter Gloves",price:249,category:"Accessories",icon:"🧤"},
+  {id:186,name:"Cute Ear Muffs",price:299,category:"Accessories",icon:"🎧"},
+  {id:187,name:"Woolen Socks Pack",price:199,category:"Accessories",icon:"🧦"},
+  {id:188,name:"Winter Scarf",price:349,category:"Accessories",icon:"🧣"},
+  {id:189,name:"Thermal Innerwear Set",price:599,category:"Fashion",icon:"🧥"},
 ];
 
 // ================= BASIC FUNCTIONS =================
