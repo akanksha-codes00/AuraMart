@@ -205,6 +205,103 @@ const products = [
   {id:187,name:"Woolen Socks Pack",price:199,category:"Accessories",icon:"🧦"},
   {id:188,name:"Winter Scarf",price:349,category:"Accessories",icon:"🧣"},
   {id:189,name:"Thermal Innerwear Set",price:599,category:"Fashion",icon:"🧥"},
+  // ===== NEW COLLECTION: 190-269 =====
+
+  // ELECTRONICS
+  {id:190,name:"Laptop Backpack",price:999,category:"Electronics",icon:"💻"},
+  {id:191,name:"Mechanical Gaming Keyboard",price:2499,category:"Electronics",icon:"⌨️"},
+  {id:192,name:"Wireless Bluetooth Headset",price:1299,category:"Electronics",icon:"🎧"},
+  {id:193,name:"Smart Fitness Band",price:1199,category:"Electronics",icon:"⌚"},
+  {id:194,name:"Ring Light with Stand",price:699,category:"Electronics",icon:"💡"},
+  {id:195,name:"Mini USB Desk Fan",price:299,category:"Electronics",icon:"🌀"},
+  {id:196,name:"Laptop Stand",price:599,category:"Electronics",icon:"💻"},
+  {id:197,name:"Wireless Presenter",price:799,category:"Electronics",icon:"🖱️"},
+  {id:198,name:"HDMI Cable",price:199,category:"Electronics",icon:"🔌"},
+  {id:199,name:"Portable SSD Case",price:399,category:"Electronics",icon:"💾"},
+  {id:200,name:"Smart Digital Thermometer",price:349,category:"Electronics",icon:"🌡️"},
+
+  // FASHION
+  {id:201,name:"Women's Anarkali Suit",price:1299,category:"Fashion",icon:"👗"},
+  {id:202,name:"Printed Cotton Saree",price:899,category:"Fashion",icon:"🥻"},
+  {id:203,name:"Women's Denim Jeans",price:799,category:"Fashion",icon:"👖"},
+  {id:204,name:"Men's Formal Trousers",price:899,category:"Fashion",icon:"👖"},
+  {id:205,name:"Women's Crop Top",price:349,category:"Fashion",icon:"👚"},
+  {id:206,name:"Men's Polo T-Shirt",price:499,category:"Fashion",icon:"👕"},
+  {id:207,name:"Floral Printed Kurta",price:599,category:"Fashion",icon:"🌸"},
+  {id:208,name:"Women's Co-ord Set",price:999,category:"Fashion",icon:"👗"},
+  {id:209,name:"Men's Denim Jacket",price:1199,category:"Fashion",icon:"🧥"},
+  {id:210,name:"Women's Winter Poncho",price:899,category:"Fashion",icon:"🧶"},
+  {id:211,name:"Casual Canvas Shoes",price:799,category:"Fashion",icon:"👟"},
+  {id:212,name:"Women's Printed Leggings",price:299,category:"Fashion",icon:"👖"},
+
+  // ACCESSORIES
+  {id:213,name:"Heart Shape Earrings",price:149,category:"Accessories",icon:"💖"},
+  {id:214,name:"Pearl Necklace Set",price:399,category:"Accessories",icon:"📿"},
+  {id:215,name:"Cute Mini Wallet",price:249,category:"Accessories",icon:"👛"},
+  {id:216,name:"Floral Hair Scrunchies",price:99,category:"Accessories",icon:"🌸"},
+  {id:217,name:"Premium Sunglasses",price:699,category:"Accessories",icon:"🕶️"},
+  {id:218,name:"Women's Tote Bag",price:599,category:"Accessories",icon:"👜"},
+  {id:219,name:"Cute Phone Charm",price:129,category:"Accessories",icon:"📱"},
+  {id:220,name:"Butterfly Hair Band",price:149,category:"Accessories",icon:"🦋"},
+  {id:221,name:"Gold Plated Bracelet",price:299,category:"Accessories",icon:"✨"},
+  {id:222,name:"Travel Passport Holder",price:249,category:"Accessories",icon:"🛂"},
+
+  // PERSONAL CARE
+  {id:223,name:"Coconut Hair Oil",price:199,category:"Personal Care",icon:"🥥"},
+  {id:224,name:"Vitamin E Body Lotion",price:299,category:"Personal Care",icon:"🧴"},
+  {id:225,name:"Aloe Vera Face Gel",price:179,category:"Personal Care",icon:"🌿"},
+  {id:226,name:"Gentle Body Wash",price:249,category:"Personal Care",icon:"🫧"},
+  {id:227,name:"Anti-Frizz Hair Serum",price:349,category:"Personal Care",icon:"💧"},
+  {id:228,name:"Rose Water Face Toner",price:149,category:"Personal Care",icon:"🌹"},
+  {id:229,name:"Foot Care Cream",price:199,category:"Personal Care",icon:"🧴"},
+  {id:230,name:"Refreshing Shower Gel",price:199,category:"Personal Care",icon:"🫧"},
+  {id:231,name:"Hair Mask",price:299,category:"Personal Care",icon:"🧖"},
+  {id:232,name:"Handmade Bath Soap Set",price:249,category:"Personal Care",icon:"🧼"},
+
+  // HOME & LIVING
+  {id:233,name:"Aesthetic LED Moon Lamp",price:499,category:"Home & Living",icon:"🌙"},
+  {id:234,name:"Cute Ceramic Flower Pot",price:299,category:"Home & Living",icon:"🪴"},
+  {id:235,name:"Macrame Wall Hanging",price:399,category:"Home & Living",icon:"🪢"},
+  {id:236,name:"Aesthetic Photo Frame",price:249,category:"Home & Living",icon:"🖼️"},
+  {id:237,name:"Decorative Bedside Lamp",price:599,category:"Home & Living",icon:"💡"},
+  {id:238,name:"Cute Printed Bedsheet",price:699,category:"Home & Living",icon:"🛏️"},
+  {id:239,name:"Kitchen Storage Jars",price:349,category:"Home & Living",icon:"🫙"},
+  {id:240,name:"Decorative Mirror",price:499,category:"Home & Living",icon:"🪞"},
+  {id:241,name:"Aesthetic Desk Organizer",price:299,category:"Home & Living",icon:"🗂️"},
+  {id:242,name:"Soft Plush Cushion",price:349,category:"Home & Living",icon:"🧸"},
+
+  // BEAUTY
+  {id:243,name:"Matte Liquid Lipstick",price:249,category:"Beauty",icon:"💄"},
+  {id:244,name:"Blush and Highlighter Duo",price:399,category:"Beauty",icon:"🌸"},
+  {id:245,name:"Makeup Sponge Set",price:149,category:"Beauty",icon:"🩷"},
+  {id:246,name:"Glitter Eyeshadow Kit",price:349,category:"Beauty",icon:"✨"},
+  {id:247,name:"Nail Polish Collection",price:299,category:"Beauty",icon:"💅"},
+  {id:248,name:"Makeup Fixing Mist",price:299,category:"Beauty",icon:"💦"},
+  {id:249,name:"Tinted Lip Balm",price:179,category:"Beauty",icon:"💋"},
+  {id:250,name:"Eyebrow Pencil Set",price:149,category:"Beauty",icon:"🖌️"},
+  {id:251,name:"Compact Makeup Mirror",price:199,category:"Beauty",icon:"🪞"},
+  {id:252,name:"Makeup Travel Kit",price:599,category:"Beauty",icon:"💄"},
+
+  // SPORTS & FITNESS
+  {id:253,name:"Adjustable Yoga Strap",price:199,category:"Sports & Fitness",icon:"🧘"},
+  {id:254,name:"Sports Skipping Rope",price:149,category:"Sports & Fitness",icon:"🏃"},
+  {id:255,name:"Gym Duffle Bag",price:799,category:"Sports & Fitness",icon:"🎒"},
+  {id:256,name:"Yoga Meditation Cushion",price:499,category:"Sports & Fitness",icon:"🧘"},
+  {id:257,name:"Sports Wrist Band",price:149,category:"Sports & Fitness",icon:"💪"},
+  {id:258,name:"Fitness Foam Roller",price:499,category:"Sports & Fitness",icon:"🏋️"},
+  {id:259,name:"Insulated Gym Shaker",price:299,category:"Sports & Fitness",icon:"🥤"},
+  {id:260,name:"Cricket Practice Gloves",price:399,category:"Sports & Fitness",icon:"🏏"},
+  {id:261,name:"Badminton Racket",price:699,category:"Sports & Fitness",icon:"🏸"},
+  {id:262,name:"Sports Ankle Support",price:249,category:"Sports & Fitness",icon:"🏃"},
+
+  // EXTRA WINTER & LIFESTYLE
+  {id:263,name:"Fleece Winter Socks",price:199,category:"Fashion",icon:"🧦"},
+  {id:264,name:"Women's Woolen Shawl",price:699,category:"Fashion",icon:"🧣"},
+  {id:265,name:"Knitted Winter Beanie",price:249,category:"Accessories",icon:"🧢"},
+  {id:266,name:"Cute Teddy Keychain",price:99,category:"Accessories",icon:"🧸"},
+  {id:267,name:"Winter Thermal Socks",price:179,category:"Accessories",icon:"🧦"},
+  {id:268,name:"Printed Travel Mug",price:299,category:"Home & Living",icon:"☕"},
+  {id:269,name:"Cute Mini Storage Box",price:199,category:"Home & Living",icon:"🎀"},
 ];
 
 // ================= BASIC FUNCTIONS =================
