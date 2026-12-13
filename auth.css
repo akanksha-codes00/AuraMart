@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #fce4ec, #e8ddff, #d9eaff);
+}
+
+.auth-container {
+    width: 100%;
+    max-width: 430px;
+    background: rgba(255,255,255,0.94);
+    padding: 35px;
+    border-radius: 22px;
+    box-shadow: 0 15px 45px rgba(95,65,130,0.16);
+}
+
+.logo {
+    text-align: center;
+    font-size: 30px;
+    font-weight: 800;
+    color: #8054c7;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #888;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+h2 {
+    text-align: center;
+    color: #392b50;
+    margin-bottom: 22px;
+}
+
+.input-group {
+    margin-bottom: 16px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 13px;
+    color: #51465f;
+    margin-bottom: 7px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #e4d8f3;
+    border-radius: 10px;
+    outline: none;
+    background: #faf8ff;
+    font-size: 13px;
+}
+
+.input-group input:focus {
+    border-color: #9668d5;
+}
+
+.auth-btn {
+    width: 100%;
+    padding: 13px;
+    background: linear-gradient(135deg, #a36ce0, #7850c6);
+    border: none;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.auth-btn:hover {
+    opacity: 0.9;
+}
+
+.switch-link {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 13px;
+    color: #777;
+}
+
+.switch-link a {
+    color: #8956ca;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.back-home {
+    display: block;
+    text-align: center;
+    margin-top: 18px;
+    color: #8054c7;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.message {
+    text-align: center;
+    font-size: 13px;
+    margin-top: 12px;
+    color: #d34d67;
+}
+
+@media(max-width:480px) {
+    .auth-container {
+        padding: 25px 20px;
+    }
+}
