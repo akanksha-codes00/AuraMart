@@ -302,6 +302,53 @@ const products = [
   {id:267,name:"Winter Thermal Socks",price:179,category:"Accessories",icon:"🧦"},
   {id:268,name:"Printed Travel Mug",price:299,category:"Home & Living",icon:"☕"},
   {id:269,name:"Cute Mini Storage Box",price:199,category:"Home & Living",icon:"🎀"},
+  // ===== NEW COLLECTION: 265-294 =====
+
+  // ELECTRONICS
+  {id:265,name:"Knitted Winter Beanie",price:299,category:"Fashion",icon:"🧢"},
+  {id:266,name:"Wireless Gaming Headset",price:1599,category:"Electronics",icon:"🎧"},
+  {id:267,name:"Portable Bluetooth Microphone",price:899,category:"Electronics",icon:"🎤"},
+  {id:268,name:"Rechargeable Table Fan",price:699,category:"Electronics",icon:"🌀"},
+  {id:269,name:"Smart Digital Clock",price:499,category:"Electronics",icon:"⏰"},
+
+  // FASHION
+  {id:270,name:"Women's Printed Kurta Set",price:899,category:"Fashion",icon:"👗"},
+  {id:271,name:"Men's Casual Jacket",price:1199,category:"Fashion",icon:"🧥"},
+  {id:272,name:"Women's Winter Tracksuit",price:999,category:"Fashion",icon:"👚"},
+  {id:273,name:"Elegant Party Wear Saree",price:1499,category:"Fashion",icon:"🥻"},
+  {id:274,name:"High Waist Wide Leg Jeans",price:899,category:"Fashion",icon:"👖"},
+
+  // ACCESSORIES
+  {id:275,name:"Cute Butterfly Hair Clips",price:129,category:"Accessories",icon:"🦋"},
+  {id:276,name:"Premium Travel Handbag",price:799,category:"Accessories",icon:"👜"},
+  {id:277,name:"Heart Pendant Necklace",price:249,category:"Accessories",icon:"💖"},
+  {id:278,name:"Aesthetic Phone Case",price:199,category:"Accessories",icon:"📱"},
+
+  // PERSONAL CARE
+  {id:279,name:"Vitamin C Body Lotion",price:299,category:"Personal Care",icon:"🧴"},
+  {id:280,name:"Refreshing Face Cleanser",price:249,category:"Personal Care",icon:"🫧"},
+  {id:281,name:"Nourishing Hair Oil",price:199,category:"Personal Care",icon:"🌿"},
+  {id:282,name:"Aloe Vera Moisturizer",price:249,category:"Personal Care",icon:"🌱"},
+
+  // HOME & LIVING
+  {id:283,name:"Aesthetic Table Decor",price:349,category:"Home & Living",icon:"🏡"},
+  {id:284,name:"Cute LED Cloud Lamp",price:599,category:"Home & Living",icon:"☁️"},
+  {id:285,name:"Decorative Wall Shelf",price:499,category:"Home & Living",icon:"🪴"},
+  {id:286,name:"Luxury Blanket",price:899,category:"Home & Living",icon:"🛏️"},
+
+  // BEAUTY
+  {id:287,name:"Rose Gold Makeup Kit",price:699,category:"Beauty",icon:"💄"},
+  {id:288,name:"Peach Blush Palette",price:299,category:"Beauty",icon:"🍑"},
+  {id:289,name:"Glossy Lip Tint Set",price:349,category:"Beauty",icon:"💋"},
+
+  // SPORTS & FITNESS
+  {id:290,name:"Premium Yoga Mat",price:699,category:"Sports & Fitness",icon:"🧘"},
+  {id:291,name:"Adjustable Fitness Rope",price:199,category:"Sports & Fitness",icon:"🏃"},
+  {id:292,name:"Gym Training Gloves",price:299,category:"Sports & Fitness",icon:"🥊"},
+
+  // EXTRA LIFESTYLE
+  {id:293,name:"Cute Plush Teddy Bear",price:499,category:"Home & Living",icon:"🧸"},
+  {id:294,name:"Aesthetic Ceramic Mug",price:249,category:"Home & Living",icon:"☕"}
 ];
 
 // ================= BASIC FUNCTIONS =================
