@@ -13,7 +13,11 @@ body {
     justify-content: center;
     align-items: center;
     padding: 20px;
-    background: linear-gradient(135deg, #fce4ec, #e8ddff, #d9eaff);
+    background-image: url("./signup-bg.png");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+    
 }
 
 .auth-container {
