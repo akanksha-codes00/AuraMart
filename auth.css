@@ -14,9 +14,9 @@ body {
     align-items: center;
     padding: 20px;
     background-image: url(signup-bg.png);
-background-size: cover;
-background-position: center;
-background-repeat: no-repeat;
+    background-image: url("dashboard-bg.png");
+    
+    
     
 }
 
