@@ -8,16 +8,20 @@
 }
 
 body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+
     min-height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 20px;
-    background-image: url(signup-bg.png);
-    background-image: url("dashboard-bg.png");
-    
-    
-    
+
+    background-image: url("signup-bg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 .auth-container {
