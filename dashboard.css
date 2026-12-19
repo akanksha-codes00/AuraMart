@@ -1,0 +1,36 @@
+/* ===== AURAMART DASHBOARD BACKGROUND ===== */
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    background-image:
+        linear-gradient(
+            rgba(255, 255, 255, 0.20),
+            rgba(255, 255, 255, 0.20)
+        ),
+        url("dashboard-bg.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Dashboard Main Section */
+
+.dashboard-container {
+    min-height: 100vh;
+    padding: 25px;
+    position: relative;
+}
+
+/* Premium Glass Effect */
+
+.dashboard-card {
+    background: rgba(255, 255, 255, 0.82);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(80, 60, 40, 0.10);
+}
