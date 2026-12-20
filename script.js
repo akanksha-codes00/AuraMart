@@ -348,7 +348,74 @@ const products = [
 
   // EXTRA LIFESTYLE
   {id:293,name:"Cute Plush Teddy Bear",price:499,category:"Home & Living",icon:"🧸"},
-  {id:294,name:"Aesthetic Ceramic Mug",price:249,category:"Home & Living",icon:"☕"}
+  {id:294,name:"Aesthetic Ceramic Mug",price:249,category:"Home & Living",icon:"☕"},
+  // ===== NEW COLLECTION: 270-319 =====
+
+  // ELECTRONICS
+  {id:270,name:"Smart LED Projector",price:2999,category:"Electronics",icon:"📽️"},
+  {id:271,name:"Wireless Gaming Headset",price:1799,category:"Electronics",icon:"🎧"},
+  {id:272,name:"Portable Laptop Stand",price:699,category:"Electronics",icon:"💻"},
+  {id:273,name:"Mini Bluetooth Printer",price:1999,category:"Electronics",icon:"🖨️"},
+  {id:274,name:"USB Rechargeable Lamp",price:399,category:"Electronics",icon:"💡"},
+  {id:275,name:"Smart Digital Clock",price:599,category:"Electronics",icon:"⏰"},
+  {id:276,name:"Wireless Microphone",price:999,category:"Electronics",icon:"🎤"},
+
+  // FASHION
+  {id:277,name:"Elegant Anarkali Dress",price:1499,category:"Fashion",icon:"👗"},
+  {id:278,name:"Women's Floral Kurta",price:599,category:"Fashion",icon:"🌸"},
+  {id:279,name:"Oversized Denim Shirt",price:899,category:"Fashion",icon:"👔"},
+  {id:280,name:"Casual Cotton Trousers",price:699,category:"Fashion",icon:"👖"},
+  {id:281,name:"Women's Party Wear Gown",price:1799,category:"Fashion",icon:"👗"},
+  {id:282,name:"Printed Winter Cardigan",price:999,category:"Fashion",icon:"🧶"},
+  {id:283,name:"Classic Denim Shorts",price:499,category:"Fashion",icon:"🩳"},
+
+  // ACCESSORIES
+  {id:284,name:"Aesthetic Mini Sling Bag",price:499,category:"Accessories",icon:"👜"},
+  {id:285,name:"Pearl Hair Band",price:149,category:"Accessories",icon:"🎀"},
+  {id:286,name:"Butterfly Earrings",price:199,category:"Accessories",icon:"🦋"},
+  {id:287,name:"Premium Leather Wallet",price:399,category:"Accessories",icon:"👛"},
+  {id:288,name:"Cute Phone Cover",price:199,category:"Accessories",icon:"📱"},
+  {id:289,name:"Elegant Pendant Set",price:349,category:"Accessories",icon:"📿"},
+  {id:290,name:"Travel Cosmetic Pouch",price:249,category:"Accessories",icon:"👝"},
+
+  // PERSONAL CARE
+  {id:291,name:"Lavender Body Lotion",price:299,category:"Personal Care",icon:"💜"},
+  {id:292,name:"Vitamin E Face Cream",price:249,category:"Personal Care",icon:"🧴"},
+  {id:293,name:"Refreshing Body Mist",price:349,category:"Personal Care",icon:"🌸"},
+  {id:294,name:"Aloe Vera Shampoo",price:199,category:"Personal Care",icon:"🌿"},
+  {id:295,name:"Hydrating Face Wash",price:179,category:"Personal Care",icon:"🫧"},
+  {id:296,name:"Nourishing Hair Mask",price:299,category:"Personal Care",icon:"🧖"},
+
+  // HOME & LIVING
+  {id:297,name:"Aesthetic Table Clock",price:399,category:"Home & Living",icon:"🕰️"},
+  {id:298,name:"Pastel Ceramic Vase",price:349,category:"Home & Living",icon:"🏺"},
+  {id:299,name:"Cute Butterfly Wall Decor",price:299,category:"Home & Living",icon:"🦋"},
+  {id:300,name:"Fluffy Decorative Rug",price:799,category:"Home & Living",icon:"🧶"},
+  {id:301,name:"Aesthetic Desk Lamp",price:499,category:"Home & Living",icon:"💡"},
+  {id:302,name:"Decorative Storage Box",price:249,category:"Home & Living",icon:"🎁"},
+
+  // BEAUTY
+  {id:303,name:"Peach Blush Palette",price:299,category:"Beauty",icon:"🍑"},
+  {id:304,name:"Glossy Lip Tint",price:199,category:"Beauty",icon:"💄"},
+  {id:305,name:"Pastel Nail Paint Set",price:249,category:"Beauty",icon:"💅"},
+  {id:306,name:"Makeup Brush Collection",price:399,category:"Beauty",icon:"🖌️"},
+  {id:307,name:"Shimmer Highlighter",price:299,category:"Beauty",icon:"✨"},
+  {id:308,name:"Cute Makeup Organizer",price:349,category:"Beauty",icon:"🪞"},
+
+  // SPORTS & FITNESS
+  {id:309,name:"Premium Yoga Mat",price:699,category:"Sports & Fitness",icon:"🧘"},
+  {id:310,name:"Fitness Resistance Rope",price:249,category:"Sports & Fitness",icon:"💪"},
+  {id:311,name:"Sports Gym Gloves",price:299,category:"Sports & Fitness",icon:"🥊"},
+  {id:312,name:"Insulated Sports Bottle",price:399,category:"Sports & Fitness",icon:"🥤"},
+  {id:313,name:"Badminton Kit",price:999,category:"Sports & Fitness",icon:"🏸"},
+  {id:314,name:"Adjustable Fitness Bench",price:2499,category:"Sports & Fitness",icon:"🏋️"},
+
+  // EXTRA LIFESTYLE
+  {id:315,name:"Cute Plush Teddy Bear",price:499,category:"Home & Living",icon:"🧸"},
+  {id:316,name:"Aesthetic Mini Diary",price:149,category:"Accessories",icon:"📔"},
+  {id:317,name:"Pastel Stationery Set",price:299,category:"Accessories",icon:"✏️"},
+  {id:318,name:"Reusable Shopping Tote",price:199,category:"Accessories",icon:"🛍️"},
+  {id:319,name:"Decorative Photo Album",price:399,category:"Home & Living",icon:"📸"},
 ];
 
 // ================= BASIC FUNCTIONS =================
