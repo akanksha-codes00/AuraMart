@@ -408,30 +408,6 @@ const products = [
   {id:304,name:"Makeup Remover",price:199,category:"Beauty",icon:"🧴"},
   {id:305,name:"Cute Makeup Pouch",price:249,category:"Beauty",icon:"👝"},
 
-  // HOME & LIVING
-  {id:306,name:"Aesthetic Table Decor",price:399,category:"Home & Living",icon:"🏡"},
-  {id:307,name:"LED Cloud Lamp",price:699,category:"Home & Living",icon:"☁️"},
-  {id:308,name:"Cute Ceramic Mug",price:199,category:"Home & Living",icon:"☕"},
-  {id:309,name:"Artificial Flower Bouquet",price:349,category:"Home & Living",icon:"💐"},
-  {id:310,name:"Decorative Wall Mirror",price:599,category:"Home & Living",icon:"🪞"},
-  {id:311,name:"Aesthetic Desk Mat",price:299,category:"Home & Living",icon:"🖥️"},
-  {id:312,name:"Mini Storage Drawer",price:449,category:"Home & Living",icon:"🗄️"},
-  {id:313,name:"Fairy Light Curtain",price:499,category:"Home & Living",icon:"✨"},
-
-  // SPORTS & FITNESS
-  {id:314,name:"Premium Yoga Mat",price:799,category:"Sports & Fitness",icon:"🧘"},
-  {id:315,name:"Adjustable Jump Rope",price:249,category:"Sports & Fitness",icon:"🏃"},
-  {id:316,name:"Gym Training Gloves",price:299,category:"Sports & Fitness",icon:"🥊"},
-  {id:317,name:"Sports Running Belt",price:349,category:"Sports & Fitness",icon:"🏃"},
-  {id:318,name:"Fitness Yoga Ball",price:599,category:"Sports & Fitness",icon:"⚽"},
-  {id:319,name:"Gym Shaker Bottle",price:249,category:"Sports & Fitness",icon:"🥤"},
-  {id:320,name:"Resistance Band Set",price:399,category:"Sports & Fitness",icon:"💪"},
-
-  // EXTRA LIFESTYLE PRODUCTS
-  {id:321,name:"Cute Travel Diary",price:199,category:"Accessories",icon:"📔"},
-  {id:322,name:"Premium Water Bottle",price:399,category:"Accessories",icon:"🥤"},
-  {id:323,name:"Aesthetic Photo Album",price:349,category:"Home & Living",icon:"📸"},
-  {id:324,name:"Portable Jewelry Organizer",price:299,category:"Accessories",icon:"💍"}
 ];
   
 
