@@ -389,25 +389,6 @@ const products = [
   {id:289,name:"Premium Card Holder",price:249,category:"Accessories",icon:"💳"},
   {id:290,name:"Stylish Tote Backpack",price:899,category:"Accessories",icon:"🎒"},
 
-  // PERSONAL CARE
-  {id:291,name:"Vitamin C Body Wash",price:249,category:"Personal Care",icon:"🫧"},
-  {id:292,name:"Aloe Vera Moisturizer",price:299,category:"Personal Care",icon:"🌿"},
-  {id:293,name:"Nourishing Hair Oil",price:199,category:"Personal Care",icon:"🥥"},
-  {id:294,name:"Hydrating Body Lotion",price:349,category:"Personal Care",icon:"🧴"},
-  {id:295,name:"Refreshing Face Toner",price:199,category:"Personal Care",icon:"🌹"},
-  {id:296,name:"Gentle Hand Cream",price:149,category:"Personal Care",icon:"🧴"},
-  {id:297,name:"Daily Hair Shampoo",price:249,category:"Personal Care",icon:"🫧"},
-
-  // BEAUTY
-  {id:298,name:"Korean Lip Tint",price:249,category:"Beauty",icon:"💋"},
-  {id:299,name:"Rose Blush Palette",price:349,category:"Beauty",icon:"🌸"},
-  {id:300,name:"Waterproof Kajal",price:149,category:"Beauty",icon:"🖊️"},
-  {id:301,name:"Makeup Brush Kit",price:399,category:"Beauty",icon:"🖌️"},
-  {id:302,name:"Glossy Nail Paint Set",price:249,category:"Beauty",icon:"💅"},
-  {id:303,name:"Shimmer Highlighter",price:299,category:"Beauty",icon:"✨"},
-  {id:304,name:"Makeup Remover",price:199,category:"Beauty",icon:"🧴"},
-  {id:305,name:"Cute Makeup Pouch",price:249,category:"Beauty",icon:"👝"},
-
 ];
   
 
