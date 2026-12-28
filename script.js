@@ -346,27 +346,6 @@ const products = [
   {id:296,name:"Gentle Hand Cream",price:149,category:"Personal Care",icon:"🧴"},
   {id:297,name:"Daily Hair Shampoo",price:249,category:"Personal Care",icon:"🫧"},
 
-  // BEAUTY
-  {id:298,name:"Korean Lip Tint",price:249,category:"Beauty",icon:"💋"},
-  {id:299,name:"Rose Blush Palette",price:349,category:"Beauty",icon:"🌸"},
-  {id:300,name:"Waterproof Kajal",price:149,category:"Beauty",icon:"🖊️"},
-  {id:301,name:"Makeup Brush Kit",price:399,category:"Beauty",icon:"🖌️"},
-  {id:302,name:"Glossy Nail Paint Set",price:249,category:"Beauty",icon:"💅"},
-  {id:303,name:"Shimmer Highlighter",price:299,category:"Beauty",icon:"✨"},
-  {id:304,name:"Makeup Remover",price:199,category:"Beauty",icon:"🧴"},
-  {id:305,name:"Cute Makeup Pouch",price:249,category:"Beauty",icon:"👝"},
-// ===== NEW PRODUCTS: 265-324 =====
-
-  // FASHION
-  {id:265,name:"Fleece Winter Socks",price:199,category:"Fashion",icon:"🧦"},
-  {id:266,name:"Women's Woolen Shawl",price:699,category:"Fashion",icon:"🧣"},
-  {id:267,name:"Knitted Winter Beanie",price:299,category:"Fashion",icon:"🧢"},
-  {id:268,name:"Women's Thermal Top",price:499,category:"Fashion",icon:"👚"},
-  {id:269,name:"Casual Denim Shorts",price:499,category:"Fashion",icon:"🩳"},
-  {id:270,name:"Women's Floral Kurta",price:599,category:"Fashion",icon:"🌸"},
-  {id:271,name:"Party Wear Gown",price:1499,category:"Fashion",icon:"👗"},
-  {id:272,name:"Men's Casual Jacket",price:1199,category:"Fashion",icon:"🧥"},
-  {id:273,name:"Printed Cotton Dupatta",price:249,category:"Fashion",icon:"🧣"},
 
   
 ];
