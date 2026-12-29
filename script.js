@@ -337,16 +337,7 @@ const products = [
   {id:289,name:"Premium Card Holder",price:249,category:"Accessories",icon:"💳"},
   {id:290,name:"Stylish Tote Backpack",price:899,category:"Accessories",icon:"🎒"},
 
-  // PERSONAL CARE
-  {id:291,name:"Vitamin C Body Wash",price:249,category:"Personal Care",icon:"🫧"},
-  {id:292,name:"Aloe Vera Moisturizer",price:299,category:"Personal Care",icon:"🌿"},
-  {id:293,name:"Nourishing Hair Oil",price:199,category:"Personal Care",icon:"🥥"},
-  {id:294,name:"Hydrating Body Lotion",price:349,category:"Personal Care",icon:"🧴"},
-  {id:295,name:"Refreshing Face Toner",price:199,category:"Personal Care",icon:"🌹"},
-  {id:296,name:"Gentle Hand Cream",price:149,category:"Personal Care",icon:"🧴"},
-  {id:297,name:"Daily Hair Shampoo",price:249,category:"Personal Care",icon:"🫧"},
-
-
+  
   
 ];
   
