@@ -294,28 +294,7 @@ const products = [
   {id:261,name:"Badminton Racket",price:699,category:"Sports & Fitness",icon:"🏸"},
   {id:262,name:"Sports Ankle Support",price:249,category:"Sports & Fitness",icon:"🏃"},
 
-  // EXTRA WINTER & LIFESTYLE
-  {id:263,name:"Fleece Winter Socks",price:199,category:"Fashion",icon:"🧦"},
-  {id:264,name:"Women's Woolen Shawl",price:699,category:"Fashion",icon:"🧣"},
-  {id:265,name:"Knitted Winter Beanie",price:249,category:"Accessories",icon:"🧢"},
-  {id:266,name:"Cute Teddy Keychain",price:99,category:"Accessories",icon:"🧸"},
-  {id:267,name:"Winter Thermal Socks",price:179,category:"Accessories",icon:"🧦"},
-  {id:268,name:"Printed Travel Mug",price:299,category:"Home & Living",icon:"☕"},
-  {id:269,name:"Cute Mini Storage Box",price:199,category:"Home & Living",icon:"🎀"},
-  // ===== NEW COLLECTION: 265-294 =====
-  // ===== NEW PRODUCTS: 265-324 =====
-
-  // FASHION
-  {id:265,name:"Fleece Winter Socks",price:199,category:"Fashion",icon:"🧦"},
-  {id:266,name:"Women's Woolen Shawl",price:699,category:"Fashion",icon:"🧣"},
-  {id:267,name:"Knitted Winter Beanie",price:299,category:"Fashion",icon:"🧢"},
-  {id:268,name:"Women's Thermal Top",price:499,category:"Fashion",icon:"👚"},
-  {id:269,name:"Casual Denim Shorts",price:499,category:"Fashion",icon:"🩳"},
-  {id:270,name:"Women's Floral Kurta",price:599,category:"Fashion",icon:"🌸"},
-  {id:271,name:"Party Wear Gown",price:1499,category:"Fashion",icon:"👗"},
-  {id:272,name:"Men's Casual Jacket",price:1199,category:"Fashion",icon:"🧥"},
-  {id:273,name:"Printed Cotton Dupatta",price:249,category:"Fashion",icon:"🧣"},
-
+  
   
   
 ];
