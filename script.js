@@ -316,27 +316,6 @@ const products = [
   {id:272,name:"Men's Casual Jacket",price:1199,category:"Fashion",icon:"🧥"},
   {id:273,name:"Printed Cotton Dupatta",price:249,category:"Fashion",icon:"🧣"},
 
-  // ELECTRONICS
-  {id:274,name:"Wireless Gaming Headset",price:1899,category:"Electronics",icon:"🎧"},
-  {id:275,name:"Portable Mini Projector",price:3999,category:"Electronics",icon:"📽️"},
-  {id:276,name:"USB Desk Microphone",price:899,category:"Electronics",icon:"🎙️"},
-  {id:277,name:"Smart Digital Clock",price:599,category:"Electronics",icon:"⏰"},
-  {id:278,name:"Bluetooth Selfie Stick",price:499,category:"Electronics",icon:"🤳"},
-  {id:279,name:"Laptop Wireless Mouse",price:399,category:"Electronics",icon:"🖱️"},
-  {id:280,name:"Fast Charging Adapter",price:499,category:"Electronics",icon:"🔌"},
-  {id:281,name:"LED Ring Light",price:799,category:"Electronics",icon:"💡"},
-  {id:282,name:"Mini Bluetooth Printer",price:1599,category:"Electronics",icon:"🖨️"},
-
-  // ACCESSORIES
-  {id:283,name:"Korean Style Hair Clips",price:149,category:"Accessories",icon:"🎀"},
-  {id:284,name:"Elegant Pearl Earrings",price:249,category:"Accessories",icon:"💎"},
-  {id:285,name:"Mini Shoulder Bag",price:699,category:"Accessories",icon:"👜"},
-  {id:286,name:"Aesthetic Phone Cover",price:199,category:"Accessories",icon:"📱"},
-  {id:287,name:"Butterfly Pendant Necklace",price:299,category:"Accessories",icon:"🦋"},
-  {id:288,name:"Cute Hair Scrunchies Set",price:129,category:"Accessories",icon:"🌸"},
-  {id:289,name:"Premium Card Holder",price:249,category:"Accessories",icon:"💳"},
-  {id:290,name:"Stylish Tote Backpack",price:899,category:"Accessories",icon:"🎒"},
-
   
   
 ];
